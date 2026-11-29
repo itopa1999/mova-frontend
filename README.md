@@ -3,15 +3,17 @@
 3. Backend already g=have a enum same as the frontend too have the same enums create a file.ts for all enums same as the backend please and let use it stop calling raw please. 
 4. some endpoint is firing twice check and fix
 5. making sure that all the FE and BE has a strong input validation please. 
+6. please add a card like on each section so that user can know whcih session they're.
 
 
 
-10. Scheduled reports. A monthly email: "This month MOVA released ₦45,000 across 4 wallets. You broke 1 wallet. Your next release is tomorrow." Predictable, useful, keeps the app in the user's inbox.
+
+10. Scheduled reports. A monthly email: "This month PENNIEWAIT released ₦45,000 across 4 wallets. You broke 1 wallet. Your next release is tomorrow." Predictable, useful, keeps the app in the user's inbox.
 
 11. 
 # Feature Note — Bill Payments
 
-**Goal:** Let users pay airtime, data, cable TV, and electricity from MOVA.
+**Goal:** Let users pay airtime, data, cable TV, and electricity from PENNIEWAIT.
 
 **Provider:** Monnify Bills API. Fallback: Flutterwave. Backup: VTpass.
 
@@ -19,7 +21,7 @@
 
 **Design:** Manual payment, not scheduled. User picks biller, enters customer ID, validates, picks amount + source, confirms with PIN.
 
-**Source of funds:** Main MOVA balance (default) or a wallet's available balance.
+**Source of funds:** Main PENNIEWAIT balance (default) or a wallet's available balance.
 
 **Why not scheduled:** Bill amounts vary, customer IDs change, wrong meters aren't refundable.
 

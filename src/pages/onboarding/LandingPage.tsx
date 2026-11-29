@@ -152,7 +152,7 @@ const walletTypeDemos = {
       },
       {
         title: 'Released on schedule',
-        copy: 'MOVA runs it in the background.',
+        copy: 'PENNIEWAIT runs it in the background.',
       },
     ],
   },
@@ -242,7 +242,7 @@ const features = [
     id: 'released',
     icon: Wallet,
     title: 'Choose when money is released',
-    copy: 'Choose the amount and timing. MOVA follows the release schedule you set.',
+    copy: 'Choose the amount and timing. PENNIEWAIT follows the release schedule you set.',
     span: 2,
     kind: 'lock' as const,
   },
@@ -250,7 +250,7 @@ const features = [
     id: 'terms',
     icon: CalendarCheck,
     title: 'Money released on your terms',
-    copy: 'When a release is due, MOVA sends the money to the destination you selected.',
+    copy: 'When a release is due, PENNIEWAIT sends the money to the destination you selected.',
     span: 2,
     kind: 'countdown' as const,
   },
@@ -307,15 +307,15 @@ const securityItems = [
 
 const faqs = [
   {
-    q: 'Is MOVA a bank?',
-    a: 'No. MOVA is a controlled-access wallet product that works with bank-linked funding providers. Money is held with our payment partners under bank-grade custody — MOVA is not a bank itself.',
+    q: 'Is PENNIEWAIT a bank?',
+    a: 'No. PENNIEWAIT is a controlled-access wallet product that works with bank-linked funding providers. Money is held with our payment partners under bank-grade custody — PENNIEWAIT is not a bank itself.',
   },
   {
     q: 'Do I have to download an app?',
-    a: 'No. MOVA is a web app. Sign in from any modern browser on your phone, tablet, or desktop — no app store, no install, no updates to manage.',
+    a: 'No. PENNIEWAIT is a web app. Sign in from any modern browser on your phone, tablet, or desktop — no app store, no install, no updates to manage.',
   },
   {
-    q: 'How do I fund my MOVA account?',
+    q: 'How do I fund my PENNIEWAIT account?',
     a: 'Through Paystack or Flutterwave. Both providers support the funding methods available for your account, and every successful payment is signature-verified before it credits your balance.',
   },
   {
@@ -356,9 +356,9 @@ const contactMethods = [
   {
     icon: Mail,
     title: 'Email us',
-    value: 'hello@mova.app',
+    value: 'hello@penniewait.app',
     detail: 'We reply within 24 hours',
-    href: 'mailto:hello@mova.app',
+    href: 'mailto:hello@penniewait.app',
   },
   {
     icon: MessageCircle,
@@ -400,7 +400,7 @@ const workflowSteps = [
     id: 'rule',
     step: '02',
     title: 'Set your release rule',
-    copy: 'Choose how much is unlocked and how often — once, daily, weekly, monthly, quarterly, yearly, or a custom interval. MOVA reserves the target from your main balance.',
+    copy: 'Choose how much is unlocked and how often — once, daily, weekly, monthly, quarterly, yearly, or a custom interval. PENNIEWAIT reserves the target from your main balance.',
     icon: CalendarDays,
     preview: {
       heading: 'Release rule',
@@ -418,7 +418,7 @@ const workflowSteps = [
   {
     id: 'execute',
     step: '03',
-    title: 'MOVA runs it in the background',
+    title: 'PENNIEWAIT runs it in the background',
     copy: 'Our background service processes each release when it is due — even when the app is closed. Unused amounts are kept as unused, not discarded, until the next release window.',
     icon: Activity,
     preview: {
@@ -518,7 +518,7 @@ function StatusDot({ color, ring = true }: { color: string; ring?: boolean }) {
     <span className="relative flex h-2 w-2 shrink-0">
       {ring && (
         <span
-          className="mova-pulse-ring absolute inline-flex h-full w-full rounded-full"
+          className="penniewait-pulse-ring absolute inline-flex h-full w-full rounded-full"
           style={{ backgroundColor: color }}
         />
       )}
@@ -722,16 +722,16 @@ export default function LandingPage() {
       }}
     >
       <style>{`
-        @keyframes mova-pulse-ring {
+        @keyframes penniewait-pulse-ring {
           0%   { transform: scale(0.85); opacity: 0.65 }
           70%  { transform: scale(1.9);  opacity: 0 }
           100% { transform: scale(1.9);  opacity: 0 }
         }
-        .mova-pulse-ring {
-          animation: mova-pulse-ring 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        .penniewait-pulse-ring {
+          animation: penniewait-pulse-ring 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
         }
         @media (prefers-reduced-motion: reduce) {
-          .mova-pulse-ring { animation: none !important; }
+          .penniewait-pulse-ring { animation: none !important; }
         }
         html { scroll-behavior: smooth; }
       `}</style>
@@ -748,11 +748,11 @@ export default function LandingPage() {
             type="button"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
             className="flex items-center gap-2.5"
-            aria-label="MOVA home"
+            aria-label="PENNIEWAIT home"
           >
             <img
               src={LOGO_URL}
-              alt="MOVA logo"
+              alt="PENNIEWAIT logo"
               className="h-11 w-11 rounded-xl object-contain sm:h-12 sm:w-12"
               loading="eager"
               draggable={false}
@@ -761,7 +761,7 @@ export default function LandingPage() {
               className="font-mono text-[24px] font-bold tracking-[-0.08em]"
               style={{ color: themeColors.green }}
             >
-              MOVA
+              PENNIEWAIT
             </span>
           </button>
 
@@ -922,8 +922,8 @@ export default function LandingPage() {
               className="mt-4 max-w-xl text-[15px] leading-[1.6] sm:mt-6 sm:text-base sm:leading-7 md:text-lg md:leading-8"
               style={{ color: themeColors.mid }}
             >
-              Put money aside in a MOVA wallet, set your release rules and
-              schedule, and MOVA makes it available when it is due — to the
+              Put money aside in a PENNIEWAIT wallet, set your release rules and
+              schedule, and PENNIEWAIT makes it available when it is due — to the
               destination you selected, including your linked bank account.
             </p>
 
@@ -1004,7 +1004,7 @@ export default function LandingPage() {
                       className="text-[11px] font-medium sm:text-sm"
                       style={{ color: themeColors.mid }}
                     >
-                      Your MOVA wallet
+                      Your PENNIEWAIT wallet
                     </p>
                     <h2 className="mt-1 truncate text-base font-semibold tracking-tight sm:text-xl">
                       A plan that feels good.
@@ -1323,7 +1323,7 @@ export default function LandingPage() {
       >
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
           <div className="mx-auto max-w-2xl text-center">
-            <Eyebrow color={themeColors.green}>Who MOVA is for</Eyebrow>
+            <Eyebrow color={themeColors.green}>Who PENNIEWAIT is for</Eyebrow>
             <h2 className="mt-4 text-3xl font-semibold tracking-[-0.045em] sm:text-4xl">
               Built for anyone who wants their money to still be there when it
               matters.
@@ -1333,7 +1333,7 @@ export default function LandingPage() {
               style={{ color: themeColors.mid }}
             >
               If you have ever watched a carefully-saved amount disappear into
-              everyday spending, MOVA is designed for you.
+              everyday spending, PENNIEWAIT is designed for you.
             </p>
           </div>
 
@@ -1392,7 +1392,7 @@ export default function LandingPage() {
                 className="mt-1 text-xs leading-6 sm:text-sm"
                 style={{ color: themeColors.mid }}
               >
-                MOVA is a web app. Open it in your phone, tablet, or desktop
+                PENNIEWAIT is a web app. Open it in your phone, tablet, or desktop
                 browser — no install, no updates, nothing to keep track of.
               </p>
             </div>
@@ -1652,13 +1652,13 @@ export default function LandingPage() {
       {/*  BENTO FEATURES                                              */}
       {/* ============================================================ */}
       <section
-        id="why-mova"
+        id="why-penniewait"
         className="border-b"
         style={{ backgroundColor: pageBg, borderColor: hairline }}
       >
         <div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
           <div className="mx-auto max-w-2xl text-center">
-            <Eyebrow color={themeColors.green}>How MOVA helps</Eyebrow>
+            <Eyebrow color={themeColors.green}>How PENNIEWAIT helps</Eyebrow>
             <h2 className="mt-4 text-3xl font-semibold tracking-[-0.045em] sm:text-4xl">
               Make your money work with your plans.
             </h2>
@@ -1666,7 +1666,7 @@ export default function LandingPage() {
               className="mt-4 text-base leading-7"
               style={{ color: themeColors.mid }}
             >
-              Five small things MOVA does so the money you set aside stays
+              Five small things PENNIEWAIT does so the money you set aside stays
               available when — and only when — it needs to be.
             </p>
           </div>
@@ -1935,7 +1935,7 @@ export default function LandingPage() {
               className="mt-4 text-base leading-7"
               style={{ color: themeColors.mid }}
             >
-              MOVA is built so that access, payments, and balance changes are
+              PENNIEWAIT is built so that access, payments, and balance changes are
               verified at every step — not just at sign-in.
             </p>
           </div>
@@ -1995,7 +1995,7 @@ export default function LandingPage() {
                 className="mt-1 text-xs leading-6 sm:text-sm"
                 style={{ color: themeColors.mid }}
               >
-                MOVA does not store your full bank details, card numbers, or
+                PENNIEWAIT does not store your full bank details, card numbers, or
                 PINs in readable form. Sensitive values are held as secure
                 hashes or provider tokens, and we never log access tokens,
                 OTPs, or raw payment payloads.
@@ -2099,7 +2099,7 @@ export default function LandingPage() {
                 className="group inline-flex items-center gap-2 px-5 pt-3 text-sm font-semibold"
                 style={{ color: themeColors.green }}
               >
-                Explore how MOVA works
+                Explore how PENNIEWAIT works
                 <ArrowRight
                   size={16}
                   className="transition-transform group-hover:translate-x-0.5"
@@ -2192,7 +2192,7 @@ export default function LandingPage() {
                   className="text-xs font-semibold sm:text-sm"
                   style={{ color: themeColors.green }}
                 >
-                  MOVA handles this automatically — no manual steps.
+                  PENNIEWAIT handles this automatically — no manual steps.
                 </p>
               </div>
             </div>
@@ -2217,7 +2217,7 @@ export default function LandingPage() {
               className="mt-4 text-base leading-7"
               style={{ color: themeColors.mid }}
             >
-              Real feedback from people using MOVA wallets every day.
+              Real feedback from people using PENNIEWAIT wallets every day.
             </p>
           </div>
 
@@ -2305,7 +2305,7 @@ export default function LandingPage() {
           <div className="mx-auto max-w-2xl text-center">
             <Eyebrow color={themeColors.green}>Questions, answered</Eyebrow>
             <h2 className="mt-4 text-3xl font-semibold tracking-[-0.045em] sm:text-4xl">
-              Things people ask before they try MOVA.
+              Things people ask before they try PENNIEWAIT.
             </h2>
             <p
               className="mt-4 text-base leading-7"
@@ -2385,7 +2385,7 @@ export default function LandingPage() {
               className="mt-4 text-base leading-7"
               style={{ color: themeColors.mid }}
             >
-              Questions, feedback, or partnership enquiries &mdash; the MOVA
+              Questions, feedback, or partnership enquiries &mdash; the PENNIEWAIT
               team reads every message.
             </p>
           </div>
@@ -2496,7 +2496,7 @@ export default function LandingPage() {
               </h2>
               <p className="mt-4 max-w-xl text-sm leading-6 text-white/70 sm:text-base">
                 Open the app in your browser, set up your first wallet in under
-                two minutes, preview the schedule, and let MOVA handle the rest.
+                two minutes, preview the schedule, and let PENNIEWAIT handle the rest.
               </p>
             </div>
 
@@ -2540,11 +2540,11 @@ export default function LandingPage() {
                 type="button"
                 onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 className="inline-flex items-center gap-2.5"
-                aria-label="MOVA home"
+                aria-label="PENNIEWAIT home"
               >
                 <img
                   src={LOGO_URL}
-                  alt="MOVA logo"
+                  alt="PENNIEWAIT logo"
                   className="h-12 w-12 rounded-xl object-contain sm:h-14 sm:w-14"
                   loading="lazy"
                   draggable={false}
@@ -2553,7 +2553,7 @@ export default function LandingPage() {
                   className="font-mono text-2xl font-bold tracking-[-0.08em]"
                   style={{ color: themeColors.green }}
                 >
-                  MOVA
+                  PENNIEWAIT
                 </span>
               </button>
 
@@ -2600,7 +2600,7 @@ export default function LandingPage() {
             style={{ borderColor: hairline }}
           >
             <p className="text-xs" style={{ color: themeColors.light }}>
-              © {new Date().getFullYear()} MOVA. All rights reserved.
+              © {new Date().getFullYear()} PENNIEWAIT. All rights reserved.
             </p>
 
             <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
@@ -2731,7 +2731,7 @@ export default function LandingPage() {
               className="mt-4 text-sm leading-6"
               style={{ color: themeColors.mid }}
             >
-              You are about to be redirected to MOVA&rsquo;s main app — the
+              You are about to be redirected to PENNIEWAIT&rsquo;s main app — the
               web app where you sign in and manage your wallets. No download
               needed; it opens right in your browser.
             </p>

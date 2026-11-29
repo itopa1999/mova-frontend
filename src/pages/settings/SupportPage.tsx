@@ -31,7 +31,7 @@ const faqs: FAQItem[] = [
   {
     id: 2,
     question: 'How does the controlled wallet work?',
-    answer: 'A wallet keeps money you set aside separate from your main balance. Choose the amount and release schedule, and MOVA makes the money available when it is due.',
+    answer: 'A wallet keeps money you set aside separate from your main balance. Choose the amount and release schedule, and PENNIEWAIT makes the money available when it is due.',
   },
   {
     id: 3,
@@ -81,8 +81,8 @@ export default function SupportPage() {
     {
       icon: Mail,
       label: 'Email',
-      value: 'support@mova.com',
-      action: () => window.open('mailto:support@mova.com'),
+      value: 'support@penniewait.com',
+      action: () => window.open('mailto:support@penniewait.com'),
     },
     {
       icon: Phone,

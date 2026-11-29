@@ -51,7 +51,7 @@ type TabType = 'deposit' | 'history'
 
 type SheetKey = 'historyNote' | 'transactionDetails'
 
-const HISTORY_NOTE_SEEN_KEY = 'mova_history_note_seen'
+const HISTORY_NOTE_SEEN_KEY = 'penniewait_history_note_seen'
 
 const ALL_GATEWAYS = [
   {

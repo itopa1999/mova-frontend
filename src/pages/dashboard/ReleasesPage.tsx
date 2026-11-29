@@ -74,7 +74,7 @@ const TOUR_STEPS: TourStep[] = [
   },
 ]
 
-const TOUR_SEEN_KEY = 'mova_releases_tour_seen'
+const TOUR_SEEN_KEY = 'penniewait_releases_tour_seen'
 
 export default function ReleasesPage() {
   const navigate = useNavigate()

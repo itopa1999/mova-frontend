@@ -255,7 +255,7 @@ function PrivacyContent() {
               className="text-sm leading-relaxed"
               style={{ color: themeColors.mid }}
             >
-              This policy explains how MOVA collects, uses, shares, protects, and
+              This policy explains how PENNIEWAIT collects, uses, shares, protects, and
               retains personal information, including your choices about optional
               cookies and tracking.
             </p>

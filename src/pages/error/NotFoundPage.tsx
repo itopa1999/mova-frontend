@@ -84,7 +84,7 @@ export default function NotFoundPage() {
         <div className="mt-10 flex items-center gap-2">
           <img
             src={LOGO_URL}
-            alt="Mova"
+            alt="PennieWait"
             className="h-6 w-6 rounded-full object-contain"
             draggable={false}
           />
@@ -92,7 +92,7 @@ export default function NotFoundPage() {
             className="text-[13px] font-semibold tracking-[-0.02em]"
             style={{ color: themeColors.light }}
           >
-            MOVA
+            PENNIEWAIT
           </span>
         </div>
       </div>

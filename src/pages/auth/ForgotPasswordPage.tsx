@@ -449,7 +449,7 @@ export default function ForgotPasswordPage() {
             className="mt-2 text-[14px] leading-[1.65]"
             style={{ color: themeColors.mid }}
           >
-            Enter the email address or phone number associated with your MOVA
+            Enter the email address or phone number associated with your PENNIEWAIT
             account.
           </p>
         </div>
@@ -623,7 +623,7 @@ export default function ForgotPasswordPage() {
             className="mt-2 text-[14px] leading-[1.65]"
             style={{ color: themeColors.mid }}
           >
-            Create a new password for your MOVA account.
+            Create a new password for your PENNIEWAIT account.
           </p>
         </div>
 

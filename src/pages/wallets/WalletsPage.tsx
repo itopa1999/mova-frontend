@@ -82,7 +82,7 @@ const TOUR_STEPS: TourStep[] = [
   },
 ]
 
-const TOUR_SEEN_KEY = 'mova_wallets_tour_seen'
+const TOUR_SEEN_KEY = 'penniewait_wallets_tour_seen'
 
 // Carousel items
 interface CarouselItem {
@@ -112,7 +112,7 @@ const carouselItems: CarouselItem[] = [
     id: 3,
     icon: Sparkles,
     title: 'Follow the rules you set',
-    description: 'MOVA releases wallet money according to your schedule.',
+    description: 'PENNIEWAIT releases wallet money according to your schedule.',
     color: '#F472B6',
   },
 ]

@@ -14,7 +14,7 @@ interface ThemeProviderProps {
   children: ReactNode
 }
 
-const STORAGE_KEY = 'mova-theme'
+const STORAGE_KEY = 'penniewait-theme'
 
 function getStoredTheme(): Theme | null {
   try {

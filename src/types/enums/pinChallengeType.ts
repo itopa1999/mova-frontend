@@ -1,5 +1,5 @@
 /**
- * Mirror of Mova.Domain.Enums.PinChallengeType (C#).
+ * Mirror of PennieWait.Domain.Enums.PinChallengeType (C#).
  *
  * WIRE FORMAT:
  * The backend uses JsonStringEnumConverter with JsonNamingPolicy.CamelCase,

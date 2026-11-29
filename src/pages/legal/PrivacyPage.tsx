@@ -58,7 +58,7 @@ export default function PrivacyPage() {
               className="text-sm leading-relaxed"
               style={{ color: themeColors.mid }}
             >
-              This policy explains how MOVA collects, uses, shares,
+              This policy explains how PENNIEWAIT collects, uses, shares,
               protects, and retains personal information, including
               your choices about optional cookies and tracking.
             </p>
@@ -108,7 +108,7 @@ export default function PrivacyPage() {
                     type="button"
                     onClick={() =>
                       window.dispatchEvent(
-                        new Event('mova:open-cookie-settings'),
+                        new Event('penniewait:open-cookie-settings'),
                       )
                     }
                     className="mt-3 inline-flex items-center gap-2 rounded-lg border px-3 py-2 text-sm font-medium transition-opacity hover:opacity-80"
@@ -199,7 +199,7 @@ export default function PrivacyPage() {
                   size={16}
                   style={{ color: themeColors.green }}
                 />
-                About MOVA
+                About PENNIEWAIT
               </span>
 
               <span

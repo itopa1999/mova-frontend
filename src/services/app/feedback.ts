@@ -34,7 +34,7 @@ export const submitFeedback = async (
 ): Promise<ApiResponse<FeedbackData>> => {
   try {
     const response = await authApi.post<ApiResponse<FeedbackData>>(
-      '/mova/feedback',
+      '/penniewait/feedback',
       payload,
     )
 

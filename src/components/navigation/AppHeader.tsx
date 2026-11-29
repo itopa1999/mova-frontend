@@ -45,7 +45,7 @@ export default function AppHeader() {
   const initial = fullName.charAt(0).toUpperCase()
 
   const title =
-    pageTitles[location.pathname] ?? 'MOVA'
+    pageTitles[location.pathname] ?? 'PENNIEWAIT'
 
   // Read the initial badge state from sessionStorage so it survives navigation
   const [hasUnreadNotifications, setHasUnreadNotifications] = useState<boolean>(
@@ -100,7 +100,7 @@ export default function AppHeader() {
           >
             <img
               src={LOGO_URL}
-              alt="Mova"
+              alt="PennieWait"
               className="h-8 w-auto rounded-full object-contain"
               draggable={false}
             />

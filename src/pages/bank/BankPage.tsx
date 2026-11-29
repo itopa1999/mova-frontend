@@ -36,7 +36,7 @@ import { verifyPin } from '../../services/app/pin'
 import { PinChallengeType } from '../../types/enums/pinChallengeType'
 import { validateAccountNumber } from '../../utils/validation'
 
-const WHY_BANKS_SEEN_KEY = 'mova_bank_intro_seen'
+const WHY_BANKS_SEEN_KEY = 'penniewait_bank_intro_seen'
 
 type SheetKey = 'whyBanks' | 'delete'
 
@@ -820,7 +820,7 @@ export default function BankPage() {
                     style={{ color: themeColors.mid }}
                   >
                     I confirm that this is my bank account and I consent to
-                    MOVA using it for receiving funds and processing
+                    PENNIEWAIT using it for receiving funds and processing
                     transactions.
                   </span>
                 </label>
@@ -978,7 +978,7 @@ export default function BankPage() {
       >
         <div style={{ color: themeColors.mid }}>
           <p className="text-[13px] leading-[1.65]">
-            MOVA lets you set rules for when money in a wallet becomes
+            PENNIEWAIT lets you set rules for when money in a wallet becomes
             available. Link a bank account to use it as a release destination
             or to withdraw wallet funds.
           </p>
@@ -1006,7 +1006,7 @@ export default function BankPage() {
                 <p className="mt-0.5 text-[12px] leading-[1.55]">
                   When a wallet hits its scheduled release, the money is
                   sent directly to the bank account you add here. That's the
-                  whole point of MOVA — you decide <em>when</em> money becomes
+                  whole point of PENNIEWAIT — you decide <em>when</em> money becomes
                   available, and it lands in your bank.
                 </p>
               </div>
@@ -1180,7 +1180,7 @@ export default function BankPage() {
               style={{ color: '#F59E0B' }}
             />
             <p className="text-[12px] leading-[1.55]" style={{ color: themeColors.charcoal }}>
-              You'll be asked to enter your transaction PIN next to confirm this removal.
+              You'll be asked to enter your transaction PIN next to confirm this remov.
             </p>
           </div>
         </div>

@@ -208,7 +208,7 @@ export default function VerifyBvnPage() {
           style={{ color: themeColors.mid }}
         >
           We need your BVN to verify your identity and unlock instant
-          transfers on your MOVA account.
+          transfers on your PENNIEWAIT account.
         </p>
       </section>
 

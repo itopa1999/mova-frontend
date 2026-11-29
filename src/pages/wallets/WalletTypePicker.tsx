@@ -16,11 +16,11 @@ export default function WalletTypePicker() {
 
   const sheet = useBottomSheet<'join-circle'>()
   
-  const [inviteCode, setInviteCode] = useState('MOVA-')
+  const [inviteCode, setInviteCode] = useState('PENNIEWAIT-')
   const [isJoining, setIsJoining] = useState(false)
 
-  // Strict regex check: Must start with MOVA-, followed by exactly 6 letters or numbers
-  const isValidFormat = /^MOVA-[A-Z0-9]{6}$/i.test(inviteCode.trim())
+  // Strict regex check: Must start with PENNIEWAIT-, followed by exactly 6 letters or numbers
+  const isValidFormat = /^PENNIEWAIT-[A-Z0-9]{6}$/i.test(inviteCode.trim())
 
   const handleJoinCircle = async () => {
     const code = inviteCode.trim()
@@ -31,7 +31,7 @@ export default function WalletTypePicker() {
         new CustomEvent('showToast', {
           detail: { 
             type: 'error', 
-            message: 'Invalid invite code. It must be MOVA- followed by 6 characters (e.g., MOVA-A1B2C3).' 
+            message: 'Invalid invite code. It must be PENNIEWAIT- followed by 6 characters (e.g., PENNIEWAIT-A1B2C3).' 
           },
         })
       )
@@ -44,7 +44,7 @@ export default function WalletTypePicker() {
 
       if (res.is_success && res.data) {
         sheet.close()
-        setInviteCode('MOVA-')
+        setInviteCode('PENNIEWAIT-')
         navigate('/dashboard/circles/consent', {
           state: { inviteCode: code, circleDetails: res.data },
         })
@@ -54,16 +54,16 @@ export default function WalletTypePicker() {
     }
   }
 
-  // Handle input change to allow only valid characters and prevent deleting the "MOVA-" prefix
+  // Handle input change to allow only valid characters and prevent deleting the "PENNIEWAIT-" prefix
   const handleCodeChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     let value = e.target.value.toUpperCase()
     
     // If user tries to delete the prefix, force it back
-    if (!value.startsWith('MOVA-')) {
-      value = 'MOVA-' + value.replace(/^MOVA-?/, '')
+    if (!value.startsWith('PENNIEWAIT-')) {
+      value = 'PENNIEWAIT-' + value.replace(/^PENNIEWAIT-?/, '')
     }
 
-    // Limit the length to 11 characters (MOVA- + 6 chars)
+    // Limit the length to 11 characters (PENNIEWAIT- + 6 chars)
     if (value.length <= 11) {
       setInviteCode(value)
     }
@@ -278,7 +278,7 @@ export default function WalletTypePicker() {
                 type="text"
                 value={inviteCode}
                 onChange={handleCodeChange}
-                placeholder="MOVA-ABC123"
+                placeholder="PENNIEWAIT-ABC123"
                 className="w-full border-0 bg-transparent py-3 pl-2 text-[15px] font-semibold tracking-wide outline-none uppercase"
                 style={{ color: themeColors.charcoal }}
                 maxLength={11}
@@ -289,7 +289,7 @@ export default function WalletTypePicker() {
             </div>
             {!isValidFormat && inviteCode.length > 5 && (
               <p className="mt-1.5 text-[11px] font-medium" style={{ color: '#EF4444' }}>
-                Must be exactly MOVA- followed by 6 characters.
+                Must be exactly PENNIEWAIT- followed by 6 characters.
               </p>
             )}
           </div>

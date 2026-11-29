@@ -97,7 +97,7 @@ function PinSetupForm() {
           className="mb-2 text-[24px] font-extrabold tracking-[-0.03em]"
           style={{ color: themeColors.charcoal }}
         >
-          Create your MOVA PIN
+          Create your PENNIEWAIT PIN
         </h1>
 
         <p

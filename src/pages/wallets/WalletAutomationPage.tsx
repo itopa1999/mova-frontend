@@ -456,7 +456,7 @@ export default function WalletAutomationPage() {
             style={{ color: themeColors.mid }}
           >
             {isCreated
-              ? `MOVA will now refill ${walletName} automatically according to your settings. You can pause or edit it anytime.`
+              ? `PENNIEWAIT will now refill ${walletName} automatically according to your settings. You can pause or edit it anytime.`
               : `Your changes to ${walletName} automation have been saved.`}
           </p>
 
@@ -533,7 +533,7 @@ export default function WalletAutomationPage() {
             <p className="text-[13px]" style={{ color: themeColors.mid }}>
               {policy
                 ? 'Manage your automation'
-                : 'Let MOVA refill this wallet automatically'}
+                : 'Let PENNIEWAIT refill this wallet automatically'}
             </p>
           </div>
         </div>
@@ -571,7 +571,7 @@ export default function WalletAutomationPage() {
               className="mt-2 text-[13px] leading-[1.6]"
               style={{ color: themeColors.mid }}
             >
-              If you enable automation, MOVA can refill this wallet from your
+              If you enable automation, PENNIEWAIT can refill this wallet from your
               main balance based on the settings you choose. Review the refill
               rules before turning it on.
             </p>
@@ -662,7 +662,7 @@ export default function WalletAutomationPage() {
                   ? 'Bank'
                   : wallet.payoutDestination === 'wallet'
                   ? 'Wallet balance'
-                  : 'Main MOVA'}
+                  : 'Main PENNIEWAIT'}
               </span>
             </div>
           </div>
@@ -987,7 +987,7 @@ export default function WalletAutomationPage() {
                 style={{ color: themeColors.charcoal }}
               >
                 <Zap size={14} style={{ color: themeColors.mid }} />
-                When should MOVA refill this wallet?
+                When should PENNIEWAIT refill this wallet?
               </label>
 
               <div className="space-y-2">
@@ -995,7 +995,7 @@ export default function WalletAutomationPage() {
                   isSelected={triggerType === 'onthreshold'}
                   onClick={() => setTriggerType('onthreshold')}
                   title="When balance drops below a threshold"
-                  description="As soon as the wallet's locked balance falls below your number, MOVA refills it."
+                  description="As soon as the wallet's locked balance falls below your number, PENNIEWAIT refills it."
                   themeColors={themeColors}
                   isDark={isDark}
                 />
@@ -1004,7 +1004,7 @@ export default function WalletAutomationPage() {
                   isSelected={triggerType === 'oncompletion'}
                   onClick={() => setTriggerType('oncompletion')}
                   title="When the wallet completes"
-                  description="Only after the entire wallet is drained and completed, MOVA restarts a fresh cycle."
+                  description="Only after the entire wallet is drained and completed, PENNIEWAIT restarts a fresh cycle."
                   themeColors={themeColors}
                   isDark={isDark}
                 />
@@ -1250,7 +1250,7 @@ export default function WalletAutomationPage() {
                     <strong style={{ color: themeColors.charcoal }}>₦50,000</strong>{' '}
                     and your main balance is{' '}
                     <strong style={{ color: themeColors.charcoal }}>₦12,000</strong>,
-                    MOVA will refill ₦12,000 instead of skipping.
+                    PENNIEWAIT will refill ₦12,000 instead of skipping.
                   </p>
                 </div>
               )}
@@ -1376,7 +1376,7 @@ export default function WalletAutomationPage() {
                 className="text-[12px] leading-[1.55]"
                 style={{ color: themeColors.charcoal }}
               >
-                A one-time MOVA fee will be charged now. Refill principal is
+                A one-time PENNIEWAIT fee will be charged now. Refill principal is
                 only debited from your main balance when a refill actually
                 fires.
               </p>

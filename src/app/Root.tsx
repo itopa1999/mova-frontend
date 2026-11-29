@@ -9,11 +9,11 @@ import { ErrorBoundary } from './ErrorBoundary'
 
 export default function Root() {
   const [showSplash, setShowSplash] = useState(() => {
-    return !sessionStorage.getItem('mova-splash-seen')
+    return !sessionStorage.getItem('penniewait-splash-seen')
   })
 
   const handleSplashFinish = () => {
-    sessionStorage.setItem('mova-splash-seen', '1')
+    sessionStorage.setItem('penniewait-splash-seen', '1')
     setShowSplash(false)
   }
 

@@ -48,7 +48,7 @@ const IMPROVEMENT_OPTIONS = [
 const MAX_MESSAGE_LENGTH = 600
 
 const DEFAULT_ACKNOWLEDGMENT =
-  'Your feedback helps us make MOVA better for everyone. We read every message.'
+  'Your feedback helps us make PENNIEWAIT better for everyone. We read every message.'
 
 /* ------------------------------------------------------------------ */
 /*  Page                                                               */
@@ -302,7 +302,7 @@ export default function FeedbackPage() {
               className="text-[13px] font-semibold"
               style={{ color: themeColors.charcoal }}
             >
-              How is MOVA treating you?
+              How is PENNIEWAIT treating you?
             </p>
           </div>
 

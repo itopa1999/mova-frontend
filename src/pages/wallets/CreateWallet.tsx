@@ -296,7 +296,7 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
       'Four options:\n\n' +
       '• Send to Bank Account — releases go straight to your linked bank.\n' +
       '• Keep in Wallet Balance — releases stay in this wallet; pay bills or withdraw anytime.\n' +
-      '• Send to Main Account — releases go back to your main MOVA balance.\n' +
+      '• Send to Main Account — releases go back to your main PENNIEWAIT balance.\n' +
       '• Pay Utilities — releases auto-fund airtime, data, cable TV, or electricity.\n\n' +
       'Pick whichever fits how you want to use the money. You can always change it later.',
   },
@@ -304,21 +304,21 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: Landmark,
     title: 'Link your bank account',
     body:
-      'You chose to send releases to a bank account. Pick one from your saved accounts — MOVA will send each release to this account within minutes of the scheduled time.\n\n' +
+      'You chose to send releases to a bank account. Pick one from your saved accounts — PENNIEWAIT will send each release to this account within minutes of the scheduled time.\n\n' +
       'Don\'t have one saved? Tap "Add bank account" to link a new one.',
   },
   step4utilities: {
     icon: Receipt,
     title: 'Set up your utility',
     body:
-      'You chose to pay utilities. Pick which utility this wallet should fund — Airtime, Data, Cable TV, or Electricity — then enter the details MOVA needs to send each release to your biller.\n\n' +
+      'You chose to pay utilities. Pick which utility this wallet should fund — Airtime, Data, Cable TV, or Electricity — then enter the details PENNIEWAIT needs to send each release to your biller.\n\n' +
       'Each scheduled release will top up this utility automatically.',
   },
   step4info: {
     icon: Info,
     title: 'What happens with your choice',
     body:
-      'Read through the details below so you know exactly how MOVA will handle your releases for this wallet. When you\'re ready, tap Continue to set the target amount and schedule.',
+      'Read through the details below so you know exactly how PENNIEWAIT will handle your releases for this wallet. When you\'re ready, tap Continue to set the target amount and schedule.',
   },
   step5: {
     icon: Zap,
@@ -326,7 +326,7 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     body:
       'Choose the amount to set aside and when it should become available.\n\n' +
       '• Target Amount — the amount you want to put in this wallet.\n' +
-      '• MOVA Fee — a one-time fee charged at creation.\n' +
+      '• PENNIEWAIT Fee — a one-time fee charged at creation.\n' +
       '• Release Amount — how much comes out per release.\n' +
       '• Schedule Type — Once, Hourly, Daily, Weekly, Monthly, Quarterly, Yearly, or Custom.\n' +
       '• Preview — tap "Preview Schedule" to see the full timeline before you proceed.',
@@ -340,14 +340,14 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
 }
 
 const STEP_TOUR_SEEN_KEYS: Record<TourKey, string> = {
-  step1: 'mova_cw_step1_seen',
-  step2: 'mova_cw_step2_seen',
-  step3: 'mova_cw_step3_seen',
-  step4bank: 'mova_cw_step4bank_seen',
-  step4utilities: 'mova_cw_step4utilities_seen',
-  step4info: 'mova_cw_step4info_seen',
-  step5: 'mova_cw_step5_seen_v3',
-  step6: 'mova_cw_step6_seen',
+  step1: 'penniewait_cw_step1_seen',
+  step2: 'penniewait_cw_step2_seen',
+  step3: 'penniewait_cw_step3_seen',
+  step4bank: 'penniewait_cw_step4bank_seen',
+  step4utilities: 'penniewait_cw_step4utilities_seen',
+  step4info: 'penniewait_cw_step4info_seen',
+  step5: 'penniewait_cw_step5_seen_v3',
+  step6: 'penniewait_cw_step6_seen',
 }
 
 /* ───────────── Helpers ───────────── */
@@ -504,7 +504,7 @@ export default function CreateWallet() {
     overrideReleases: preview?.totalReleases,
   })
 
-  const walletFee = fees.totalMovaCharges
+  const walletFee = fees.totalPennieWaitCharges
   const totalCost = fees.totalUpfrontCharge
   const remainingBalance = availableBalance - totalCost
   const exceedsBalance = parsedTarget > 0 && totalCost > availableBalance
@@ -899,7 +899,7 @@ export default function CreateWallet() {
       if (totalUpfront > availableBalance) {
         newErrors.targetAmount = `Insufficient balance. You need ${formatCurrency(
           totalUpfront
-        )} (target ${formatCurrency(parsedTarget)} + MOVA fee ${formatCurrency(
+        )} (target ${formatCurrency(parsedTarget)} + PENNIEWAIT fee ${formatCurrency(
           walletFee
         )}), but your balance is ${formatCurrency(availableBalance)}.`
       }
@@ -1055,7 +1055,7 @@ export default function CreateWallet() {
       return
     }
     if (exceedsBalance) {
-      setSubmitError('Your MOVA fee and target exceed your available balance.')
+      setSubmitError('Your PENNIEWAIT fee and target exceed your available balance.')
       return
     }
     setSubmitError(null)
@@ -1292,7 +1292,7 @@ export default function CreateWallet() {
               "{name}"
             </span>{' '}
             is now active. Your releases start on schedule — you can sit back and
-            let MOVA handle it.
+            let PENNIEWAIT handle it.
           </p>
 
           <div
@@ -1376,7 +1376,7 @@ export default function CreateWallet() {
                   className="mt-1 text-[12px] leading-[1.55]"
                   style={{ color: themeColors.mid }}
                 >
-                  Turn on automation so MOVA refills this wallet when it runs
+                  Turn on automation so PENNIEWAIT refills this wallet when it runs
                   low — no more coming back to set it up again.
                 </p>
               </div>
@@ -1468,7 +1468,7 @@ export default function CreateWallet() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-1.5">
             <span className="text-[11px]" style={{ color: themeColors.mid }}>
-              MOVA Fee
+              PENNIEWAIT Fee
             </span>
             <span
               className="rounded-full px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide"
@@ -2174,7 +2174,7 @@ export default function CreateWallet() {
                       className="mt-0.5 text-[12px] leading-[1.5]"
                       style={{ color: themeColors.mid }}
                     >
-                      Releases stay in this wallet — pay bills inside MOVA or withdraw to your bank.
+                      Releases stay in this wallet — pay bills inside PENNIEWAIT or withdraw to your bank.
                     </p>
                   </div>
                   <div
@@ -2243,7 +2243,7 @@ export default function CreateWallet() {
                       className="mt-0.5 text-[12px] leading-[1.5]"
                       style={{ color: themeColors.mid }}
                     >
-                      Releases go back to your main MOVA account balance.
+                      Releases go back to your main PENNIEWAIT account balance.
                     </p>
                   </div>
                   <div
@@ -3098,7 +3098,7 @@ export default function CreateWallet() {
                         Releases stay in this wallet
                       </strong>{' '}
                       — Each scheduled release adds money to this wallet's
-                      available balance. It does not leave MOVA automatically.
+                      available balance. It does not leave PENNIEWAIT automatically.
                     </p>
                   </div>
 
@@ -3112,7 +3112,7 @@ export default function CreateWallet() {
                       style={{ color: themeColors.mid }}
                     >
                       <strong style={{ color: themeColors.charcoal }}>
-                        Pay bills inside MOVA
+                        Pay bills inside PENNIEWAIT
                       </strong>{' '}
                       — Use the wallet balance to pay electricity, water,
                       internet, cable TV, airtime, and other supported billers
@@ -3200,7 +3200,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Releases go back to your main account
                       </strong>{' '}
-                      — Each scheduled release is added to your main MOVA
+                      — Each scheduled release is added to your main PENNIEWAIT
                       balance — the same balance you fund and use across the
                       app.
                     </p>
@@ -3235,7 +3235,7 @@ export default function CreateWallet() {
                       <strong style={{ color: themeColors.charcoal }}>
                         Spend it freely
                       </strong>{' '}
-                      — Use it to fund other wallets, pay bills inside MOVA, or
+                      — Use it to fund other wallets, pay bills inside PENNIEWAIT, or
                       withdraw to your bank. It behaves like any other money in
                       your main balance.
                     </p>
@@ -4776,7 +4776,7 @@ export default function CreateWallet() {
                       : payoutDestination === 'wallet'
                       ? 'wallet available balance'
                       : payoutDestination === 'main'
-                      ? 'main MOVA account balance'
+                      ? 'main PENNIEWAIT account balance'
                       : 'and pay utilities bill'}
                   </strong>{' '}
                   based on the schedule above. You can pause, or

@@ -254,7 +254,7 @@ function AgreementContent() {
               className="text-sm leading-relaxed"
               style={{ color: themeColors.mid }}
             >
-              This Agreement explains the rules for using MOVA, your responsibilities,
+              This Agreement explains the rules for using PENNIEWAIT, your responsibilities,
               and how our services work. Read through every section before accepting.
             </p>
           </div>

@@ -1,4 +1,4 @@
-const DEVICE_ID_KEY = 'mova_device_id'
+const DEVICE_ID_KEY = 'penniewait_device_id'
 
 export function getOrCreateDeviceId(): string {
   let id = localStorage.getItem(DEVICE_ID_KEY)

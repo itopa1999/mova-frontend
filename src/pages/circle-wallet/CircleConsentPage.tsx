@@ -77,7 +77,7 @@ export default function CircleConsentPage() {
     destination: 'circle',
     overrideReleases: 1,
   })
-  const movaFee = fees.totalMovaCharges
+  const penniewaitFee = fees.totalPennieWaitCharges
 
   useEffect(() => {
     if (!data) {
@@ -107,7 +107,7 @@ export default function CircleConsentPage() {
   const frequencyDisplay = rulesAndSchedule.frequencyDisplay ?? ''
 
   const totalUpfront =
-    financialStats.contributionAmount + financialStats.depositAmount + movaFee
+    financialStats.contributionAmount + financialStats.depositAmount + penniewaitFee
   const remainingBalance = availableBalance - totalUpfront
   const exceedsBalance = totalUpfront > availableBalance
 
@@ -119,7 +119,7 @@ export default function CircleConsentPage() {
   const openPinSheet = () => {
     if (exceedsBalance) {
       setSubmitError(
-        'Your contribution, deposit and MOVA fee exceed your available balance.'
+        'Your contribution, deposit and PENNIEWAIT fee exceed your available balance.'
       )
       window.dispatchEvent(
         new CustomEvent('showToast', {
@@ -160,7 +160,7 @@ export default function CircleConsentPage() {
     if (exceedsBalance) {
       setIsPinModalOpen(false)
       setSubmitError(
-        'Your contribution, deposit and MOVA fee exceed your available balance.'
+        'Your contribution, deposit and PENNIEWAIT fee exceed your available balance.'
       )
       throw new Error('Insufficient balance. Please add funds to continue.')
     }
@@ -783,7 +783,7 @@ export default function CircleConsentPage() {
                         className="mt-0.5 text-[11px] leading-[1.45]"
                         style={{ color: themeColors.mid }}
                       >
-                        Your current MOVA wallet balance.
+                        Your current PENNIEWAIT wallet balance.
                       </p>
                     </div>
                     <p
@@ -851,7 +851,7 @@ export default function CircleConsentPage() {
                         className="text-[13px] font-medium"
                         style={{ color: themeColors.charcoal }}
                       >
-                        MOVA fee
+                        PENNIEWAIT fee
                       </p>
                       <p
                         className="mt-0.5 text-[11px] leading-[1.45]"
@@ -869,7 +869,7 @@ export default function CircleConsentPage() {
                       className="shrink-0 text-[13px] font-semibold"
                       style={{ color: themeColors.charcoal }}
                     >
-                      {formatCurrency(movaFee)}
+                      {formatCurrency(penniewaitFee)}
                     </p>
                   </div>
 
@@ -1197,7 +1197,7 @@ export default function CircleConsentPage() {
           <div>
             <h4 className="text-[14px] font-bold" style={{ color: themeColors.circle }}>3. The Payout Process</h4>
             <p className="mt-1 text-[12px] leading-[1.6]" style={{ color: themeColors.mid }}>
-              You don't need to do anything to receive your payout. The system runs an automated check every minute. When it is your turn, the money is credited directly into your <strong>Dedicated Circle Wallet's Available Balance</strong>. It does not go to your main MOVA balance.
+              You don't need to do anything to receive your payout. The system runs an automated check every minute. When it is your turn, the money is credited directly into your <strong>Dedicated Circle Wallet's Available Balance</strong>. It does not go to your main PENNIEWAIT balance.
             </p>
           </div>
 
@@ -1288,7 +1288,7 @@ export default function CircleConsentPage() {
               if (exceedsBalance) {
                 sheet.close()
                 setSubmitError(
-                  'Your contribution, deposit and MOVA fee exceed your available balance.'
+                  'Your contribution, deposit and PENNIEWAIT fee exceed your available balance.'
                 )
                 return
               }
@@ -1350,20 +1350,20 @@ export default function CircleConsentPage() {
             )}
             <div className="flex justify-between py-1">
               <span className="text-[13px]" style={{ color: themeColors.mid }}>
-                MOVA Fee
+                PENNIEWAIT Fee
               </span>
               <span
                 className="text-[13px] font-medium"
                 style={{ color: themeColors.charcoal }}
               >
-                {formatCurrency(movaFee)}
+                {formatCurrency(penniewaitFee)}
               </span>
             </div>
             <p
               className="mt-1 text-[10.5px] leading-[1.5]"
               style={{ color: themeColors.mid }}
             >
-              The MOVA fee is calculated on the{' '}
+              The PENNIEWAIT fee is calculated on the{' '}
               <strong style={{ color: themeColors.charcoal }}>
                 {formatCurrency(financialStats.roundPool)} round pool
               </strong>
@@ -1425,7 +1425,7 @@ export default function CircleConsentPage() {
                 <strong>
                   {formatCurrency(totalUpfront - availableBalance)}
                 </strong>{' '}
-                more to join. Add funds to your MOVA wallet and try again.
+                more to join. Add funds to your PENNIEWAIT wallet and try again.
               </p>
             </div>
           )}

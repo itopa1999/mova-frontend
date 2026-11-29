@@ -51,10 +51,17 @@ export default function TrusteeReleaseConsentPage() {
       return
     }
 
+    let decodedToken: string
+    try {
+      decodedToken = decodeURIComponent(token)
+    } catch {
+      decodedToken = token
+    }
+
     const load = async () => {
       setState('loading')
       try {
-        const res = await getReleaseRequestConsent(token)
+        const res = await getReleaseRequestConsent(decodedToken)
         if (res.is_success && res.data) {
           setData(res.data)
           setState('ready')

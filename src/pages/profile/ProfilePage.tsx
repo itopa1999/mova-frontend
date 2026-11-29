@@ -67,7 +67,7 @@ const NOTIFICATION_PREFERENCES: NotificationPreference[] = [
   {
     key: 'promotions',
     label: 'Tips & promotions',
-    description: 'Occasional tips to save smarter and offers from Mova.',
+    description: 'Occasional tips to save smarter and offers from PennieWait.',
     icon: Megaphone,
     accent: '#F59E0B',
   },
@@ -898,7 +898,7 @@ export default function ProfilePage() {
                   className="mt-0.5 text-[11px] leading-[1.5]"
                   style={{ color: themeColors.mid }}
                 >
-                  Permanently close your MOVA account and remove your data.
+                  Permanently close your PENNIEWAIT account and remove your data.
                 </p>
               </div>
 
@@ -914,7 +914,7 @@ export default function ProfilePage() {
             style={{ color: themeColors.light }}
           >
             Deleting your account will close your wallets and remove access
-            to your MOVA services. Some financial records may be retained
+            to your PENNIEWAIT services. Some financial records may be retained
             where required by law.
           </p>
         </div>

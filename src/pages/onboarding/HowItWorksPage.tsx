@@ -34,14 +34,14 @@ export default function HowItWorksPage() {
 
   const faqs = [
     {
-      question: 'What is MOVA?',
+      question: 'What is PENNIEWAIT?',
       answer:
-        'MOVA helps you control when money you set aside becomes available. Create a wallet, choose your release rules and schedule, and MOVA follows them.',
+        'PENNIEWAIT helps you control when money you set aside becomes available. Create a wallet, choose your release rules and schedule, and PENNIEWAIT follows them.',
     },
     {
-      question: 'Is MOVA free?',
+      question: 'Is PENNIEWAIT free?',
       answer:
-        'Creating an account is free. When you create a wallet, a one-time MOVA fee is charged to cover setup and the delivery of each release. Enabling automation is free — you only pay when a refill actually runs successfully.',
+        'Creating an account is free. When you create a wallet, a one-time PENNIEWAIT fee is charged to cover setup and the delivery of each release. Enabling automation is free — you only pay when a refill actually runs successfully.',
     },
     {
       question: 'Where can I learn about account security?',
@@ -117,7 +117,7 @@ export default function HowItWorksPage() {
               style={{ color: themeColors.mid }}
             >
               When all your money is available at once, money meant for later
-              can get spent early. MOVA helps you set money aside and choose
+              can get spent early. PENNIEWAIT helps you set money aside and choose
               when it becomes available.
             </p>
           </div>
@@ -369,7 +369,7 @@ export default function HowItWorksPage() {
                 className="mt-1 text-sm"
                 style={{ color: themeColors.mid }}
               >
-                MOVA follows the schedule and sends each release to the
+                PENNIEWAIT follows the schedule and sends each release to the
                 destination he selected.
               </p>
             </div>
@@ -399,7 +399,7 @@ export default function HowItWorksPage() {
                 className="text-sm leading-relaxed"
                 style={{ color: themeColors.mid }}
               >
-                John may enable wallet automation. If enabled, MOVA can refill
+                John may enable wallet automation. If enabled, PENNIEWAIT can refill
                 from his main balance according to the rules he selects.
               </p>
 
@@ -407,7 +407,7 @@ export default function HowItWorksPage() {
                 className="mt-1 text-sm"
                 style={{ color: themeColors.mid }}
               >
-                While automation is on, MOVA can refill the wallet using the
+                While automation is on, PENNIEWAIT can refill the wallet using the
                 rules he selected.
               </p>
             </div>
@@ -687,7 +687,7 @@ export default function HowItWorksPage() {
                 style={{ color: themeColors.mid }}
               >
                 Setting release rules lets John keep money meant for later
-                from being available all at once. MOVA follows his schedule,
+                from being available all at once. PENNIEWAIT follows his schedule,
                 giving him more say in when it becomes available.
               </p>
             </div>
@@ -702,7 +702,7 @@ export default function HowItWorksPage() {
               className="mb-4 text-base font-semibold"
               style={{ color: themeColors.charcoal }}
             >
-              What Changes With MOVA
+              What Changes With PENNIEWAIT
             </h2>
 
             <div className="grid grid-cols-2 gap-4">
@@ -742,7 +742,7 @@ export default function HowItWorksPage() {
                   className="mb-2 text-xs font-semibold uppercase tracking-wider"
                   style={{ color: themeColors.green }}
                 >
-                  With MOVA
+                  With PENNIEWAIT
                 </p>
 
                 <ul className="space-y-1.5">
@@ -750,7 +750,7 @@ export default function HowItWorksPage() {
                     'Set money aside in wallets',
                     'Choose how much to release',
                     'Set when money becomes available',
-                    'MOVA follows the rules you set',
+                    'PENNIEWAIT follows the rules you set',
                   ].map((item) => (
                     <li
                       key={item}
@@ -770,7 +770,7 @@ export default function HowItWorksPage() {
             </div>
           </div>
 
-          {/* Why MOVA */}
+          {/* Why PENNIEWAIT */}
           <div
             className="rounded-[18px] px-5 py-5"
             style={{ backgroundColor: themeColors.background }}
@@ -779,7 +779,7 @@ export default function HowItWorksPage() {
               className="mb-4 text-base font-semibold"
               style={{ color: themeColors.charcoal }}
             >
-              Why MOVA?
+              Why PENNIEWAIT?
             </h2>
 
             <div className="space-y-3">
@@ -809,7 +809,7 @@ export default function HowItWorksPage() {
                   className="text-sm"
                   style={{ color: themeColors.mid }}
                 >
-                  MOVA follows the rules you set
+                  PENNIEWAIT follows the rules you set
                 </span>
               </div>
 
@@ -916,7 +916,7 @@ export default function HowItWorksPage() {
             style={{ color: themeColors.green }}
           >
             <Info size={16} />
-            <span>About Mova</span>
+            <span>About PennieWait</span>
             <span className="transition-transform group-hover:translate-x-1">
               →
             </span>

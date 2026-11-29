@@ -1,5 +1,5 @@
 /**
- * Mirror of the backend transaction enums used across MOVA.
+ * Mirror of the backend transaction enums used across PENNIEWAIT.
  * Keep these values aligned with the server contract so UI labels,
  * colors, and icons stay consistent everywhere they are rendered.
  */

@@ -41,12 +41,12 @@ export default function AboutPage() {
     {
       icon: CalendarCheck,
       title: 'Your rules, followed automatically',
-      body: 'Choose how much becomes available and how often. MOVA follows the release schedule you set.',
+      body: 'Choose how much becomes available and how often. PENNIEWAIT follows the release schedule you set.',
     },
     {
       icon: Wallet,
       title: 'Choose where releases go',
-      body: 'Choose the release destination for your wallet. When a release is due, MOVA sends the money to that destination.',
+      body: 'Choose the release destination for your wallet. When a release is due, PENNIEWAIT sends the money to that destination.',
     },
     {
       icon: Wand2,
@@ -56,7 +56,7 @@ export default function AboutPage() {
     {
       icon: RefreshCw,
       title: 'Automation keeps it running',
-      body: 'If you enable wallet automation, MOVA can refill it from your main balance based on the refill rules you choose.',
+      body: 'If you enable wallet automation, PENNIEWAIT can refill it from your main balance based on the refill rules you choose.',
     },
     {
       icon: UserCheck,
@@ -76,7 +76,7 @@ export default function AboutPage() {
     {
       icon: Zap,
       title: 'A schedule you choose',
-      body: 'Create a wallet, set your release rules, and let MOVA follow the schedule you choose.',
+      body: 'Create a wallet, set your release rules, and let PENNIEWAIT follow the schedule you choose.',
     },
   ]
 
@@ -123,7 +123,7 @@ export default function AboutPage() {
         <div className="mb-8">
           <img
             src={LOGO_URL}
-            alt="Mova"
+            alt="PennieWait"
             className="h-28 w-28 rounded-full object-contain"
             draggable={false}
           />
@@ -135,7 +135,7 @@ export default function AboutPage() {
             className="text-[32px] font-extrabold leading-[1.1] tracking-[-0.03em]"
             style={{ color: themeColors.charcoal }}
           >
-            About Mova
+            About PennieWait
           </h1>
 
           <p
@@ -159,15 +159,15 @@ export default function AboutPage() {
             className="text-[11px] font-semibold uppercase tracking-wider"
             style={{ color: themeColors.green }}
           >
-            What Mova does
+            What PennieWait does
           </p>
 
           <p
             className="mt-2 text-[16px] font-semibold leading-[1.5]"
             style={{ color: themeColors.charcoal }}
           >
-            Set money aside in MOVA wallets. Choose your release rules and
-            schedule, and MOVA makes that money available when it is due.
+            Set money aside in PENNIEWAIT wallets. Choose your release rules and
+            schedule, and PENNIEWAIT makes that money available when it is due.
           </p>
         </div>
 
@@ -218,7 +218,7 @@ export default function AboutPage() {
             className="text-[18px] font-bold tracking-[-0.02em]"
             style={{ color: themeColors.charcoal }}
           >
-            Set your rules. MOVA follows the schedule.
+            Set your rules. PENNIEWAIT follows the schedule.
           </h2>
 
           <p
@@ -367,7 +367,7 @@ export default function AboutPage() {
               className="text-[13px] leading-[1.65]"
               style={{ color: themeColors.mid }}
             >
-              If you choose to use automation, MOVA can refill a wallet
+              If you choose to use automation, PENNIEWAIT can refill a wallet
               from your main balance using the refill rules you set.
             </p>
 
@@ -384,7 +384,7 @@ export default function AboutPage() {
                   className="text-[12px] leading-[1.55]"
                   style={{ color: themeColors.charcoal }}
                 >
-                  <strong>Refills by your rules</strong> — MOVA uses your
+                  <strong>Refills by your rules</strong> — PENNIEWAIT uses your
                   chosen refill settings and available main balance.
                 </p>
               </div>
@@ -458,14 +458,14 @@ export default function AboutPage() {
             className="text-[18px] font-bold tracking-[-0.02em]"
             style={{ color: themeColors.charcoal }}
           >
-            More ways to manage money with MOVA
+            More ways to manage money with PENNIEWAIT
           </h2>
 
           <p
             className="mt-1 text-[13px] leading-[1.6]"
             style={{ color: themeColors.mid }}
           >
-            Beyond managing your own spending, MOVA is designed to help
+            Beyond managing your own spending, PENNIEWAIT is designed to help
             you manage money for others and contribute towards shared
             arrangements.
           </p>
@@ -726,7 +726,7 @@ export default function AboutPage() {
             className="mt-1 text-[13px] leading-[1.6]"
             style={{ color: themeColors.mid }}
           >
-            MOVA is built around the rules you choose for your money.
+            PENNIEWAIT is built around the rules you choose for your money.
             Here is how to manage releases and your account.
           </p>
 
@@ -784,7 +784,7 @@ export default function AboutPage() {
             className="mt-1 text-[13px] leading-[1.6]"
             style={{ color: themeColors.mid }}
           >
-            Read exactly what you're agreeing to when you use MOVA.
+            Read exactly what you're agreeing to when you use PENNIEWAIT.
           </p>
 
           <div className="mt-4 space-y-3">
@@ -809,7 +809,7 @@ export default function AboutPage() {
                   className="mt-0.5 text-[12px]"
                   style={{ color: themeColors.mid }}
                 >
-                  The rules of using MOVA
+                  The rules of using PENNIEWAIT
                 </p>
               </div>
 
@@ -863,8 +863,8 @@ export default function AboutPage() {
             className="text-[13px] leading-[1.65]"
             style={{ color: themeColors.charcoal }}
           >
-            MOVA helps you decide when money set aside in a wallet
-            becomes available. You choose the rules; MOVA follows
+            PENNIEWAIT helps you decide when money set aside in a wallet
+            becomes available. You choose the rules; PENNIEWAIT follows
             the schedule.
           </p>
 
@@ -874,11 +874,11 @@ export default function AboutPage() {
           >
             Want to talk? Reach us at{' '}
             <a
-              href="mailto:hello@mova.app"
+              href="mailto:hello@penniewait.app"
               className="font-medium underline"
               style={{ color: themeColors.green }}
             >
-              hello@mova.app
+              hello@penniewait.app
             </a>
           </p>
         </div>

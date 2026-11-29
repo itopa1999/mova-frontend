@@ -1,5 +1,5 @@
 1. Savings Circles (Ajo / Esusu / Adashe)
-The cultural norm in Nigeria. A group of N people each contribute the same amount on a schedule, and one person receives the whole pot each round. MOVA automates collection, rotation order, and release timing.
+The cultural norm in Nigeria. A group of N people each contribute the same amount on a schedule, and one person receives the whole pot each round. PENNIEWAIT automates collection, rotation order, and release timing.
 
 Why it fits: Same core mechanic (money held → released on a rule), but the rule involves other people. It's the natural "group" version of Trustee Wallets.
 

@@ -77,12 +77,12 @@ interface AddedMember {
   displayName: string
   addedAt: number
   payoutPosition: number | null
-  isMovaUser: boolean
+  isPennieWaitUser: boolean
 }
 
 interface MemberSearchResult {
   found: boolean
-  isMovaUser: boolean
+  isPennieWaitUser: boolean
   identifier: string
   displayName: string
   alreadyAdded: boolean
@@ -155,11 +155,11 @@ const DAYS_OF_WEEK = [
 /* ───────────── Info hint seen keys ───────────── */
 
 const CIRCLE_INFO_SEEN_KEYS = {
-  step1Intro: 'mova_circle_info_step1_seen',
-  step5RotationFixed: 'mova_circle_info_step5_rotation_fixed_seen',
-  step5RotationRandom: 'mova_circle_info_step5_rotation_random_seen',
-  step5RotationModerator: 'mova_circle_info_step5_rotation_moderator_seen',
-  step5InviteInfo: 'mova_circle_info_step5_invite_seen',
+  step1Intro: 'penniewait_circle_info_step1_seen',
+  step5RotationFixed: 'penniewait_circle_info_step5_rotation_fixed_seen',
+  step5RotationRandom: 'penniewait_circle_info_step5_rotation_random_seen',
+  step5RotationModerator: 'penniewait_circle_info_step5_rotation_moderator_seen',
+  step5InviteInfo: 'penniewait_circle_info_step5_invite_seen',
 } as const
 
 type InfoHintKey = keyof typeof CIRCLE_INFO_SEEN_KEYS
@@ -285,12 +285,12 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
 }
 
 const STEP_TOUR_SEEN_KEYS: Record<TourKey, string> = {
-  step1: 'mova_circle_v6_step1_seen',
-  step2: 'mova_circle_v6_step2_seen',
-  step3: 'mova_circle_v6_step3_seen',
-  step4: 'mova_circle_v6_step4_seen',
-  step5: 'mova_circle_v6_step5_seen',
-  step6: 'mova_circle_v6_step6_seen',
+  step1: 'penniewait_circle_v6_step1_seen',
+  step2: 'penniewait_circle_v6_step2_seen',
+  step3: 'penniewait_circle_v6_step3_seen',
+  step4: 'penniewait_circle_v6_step4_seen',
+  step5: 'penniewait_circle_v6_step5_seen',
+  step6: 'penniewait_circle_v6_step6_seen',
 }
 
 /* ───────────── Helpers ───────────── */
@@ -527,7 +527,7 @@ export default function CreateCircle() {
     overrideReleases: 1,
   })
 
-  const walletFee = fees.totalMovaCharges
+  const walletFee = fees.totalPennieWaitCharges
   const totalCost = contribution + walletFee + deposit
   const remainingBalance = availableBalance - totalCost
   const exceedsBalance = contribution > 0 && totalCost > availableBalance
@@ -759,7 +759,7 @@ export default function CreateCircle() {
     const classified = classifyIdentifier(raw)
     if (classified.type === 'invalid') {
       setMemberSearchError(
-        'Enter a valid email, 10-11 digit phone number, or MOVA public ID'
+        'Enter a valid email, 10-11 digit phone number, or PENNIEWAIT public ID'
       )
       return
     }
@@ -794,7 +794,7 @@ export default function CreateCircle() {
 
         setMemberSearchResult({
           found: true,
-          isMovaUser: true,
+          isPennieWaitUser: true,
           identifier: data.email,
           displayName,
           alreadyAdded,
@@ -813,7 +813,7 @@ export default function CreateCircle() {
         )
         setMemberSearchResult({
           found: true,
-          isMovaUser: false,
+          isPennieWaitUser: false,
           identifier: classified.value,
           displayName: classified.value.split('@')[0],
           alreadyAdded,
@@ -823,7 +823,7 @@ export default function CreateCircle() {
       }
 
       setMemberSearchError(
-        'No MOVA account found. Enter their email address to send an email invite.'
+        'No PENNIEWAIT account found. Enter their email address to send an email invite.'
       )
     } catch {
       setMemberSearchError('Could not search right now. Please try again.')
@@ -868,7 +868,7 @@ export default function CreateCircle() {
       displayName: memberSearchResult.displayName,
       addedAt: Date.now(),
       payoutPosition: nextPosition,
-      isMovaUser: memberSearchResult.isMovaUser,
+      isPennieWaitUser: memberSearchResult.isPennieWaitUser,
     }
 
     setMembers((prev) => [...prev, newMember])
@@ -931,7 +931,7 @@ export default function CreateCircle() {
       return
     }
     if (exceedsBalance) {
-      setSubmitError('Your MOVA fee, contribution and deposit exceed your available balance.')
+      setSubmitError('Your PENNIEWAIT fee, contribution and deposit exceed your available balance.')
       return
     }
     setSubmitError(null)
@@ -1157,7 +1157,7 @@ export default function CreateCircle() {
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-1.5">
             <span className="text-[11px]" style={{ color: themeColors.mid }}>
-              MOVA Fee
+              PENNIEWAIT Fee
             </span>
             <span
               className="rounded-full px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide"
@@ -1219,7 +1219,7 @@ export default function CreateCircle() {
           className="mt-2 text-[10px] leading-[1.5]"
           style={{ color: themeColors.mid }}
         >
-          The <strong>MOVA Fee</strong> is a one-time charge. The <strong>Security Deposit</strong> is held safely and refunded when the circle completes successfully.
+          The <strong>PENNIEWAIT Fee</strong> is a one-time charge. The <strong>Security Deposit</strong> is held safely and refunded when the circle completes successfully.
         </p>
 
         {exceedsBalance && (
@@ -1384,7 +1384,7 @@ export default function CreateCircle() {
               >
                 A dedicated wallet has been created for this circle. Your
                 contributions and payouts flow through it — separate from your
-                main MOVA balance and other wallets.
+                main PENNIEWAIT balance and other wallets.
               </p>
             </div>
           </div>
@@ -2615,7 +2615,7 @@ export default function CreateCircle() {
                           className="mt-0.5 text-[12px] leading-[1.5]"
                           style={{ color: themeColors.mid }}
                         >
-                          If a member misses, MOVA deducts the penalty from
+                          If a member misses, PENNIEWAIT deducts the penalty from
                           their held deposit. Their regular contribution stays
                           the same.
                         </p>
@@ -2905,7 +2905,7 @@ export default function CreateCircle() {
                   >
                     You're automatically included in the {form.memberCount}{' '}
                     members. A separate circle wallet will be created for you —
-                    separate from your main MOVA balance. You're also included
+                    separate from your main PENNIEWAIT balance. You're also included
                     in the payout rotation.
                   </p>
                 </div>
@@ -3221,7 +3221,7 @@ export default function CreateCircle() {
                           >
                             {memberSearchResult.displayName}
                           </p>
-                          {memberSearchResult.isMovaUser ? (
+                          {memberSearchResult.isPennieWaitUser ? (
                             <span
                               className="inline-flex shrink-0 items-center gap-0.5 rounded-full px-1.5 py-0.5 text-[9px] font-bold uppercase tracking-wide"
                               style={{
@@ -3232,7 +3232,7 @@ export default function CreateCircle() {
                               }}
                             >
                               <UserCheck size={8} strokeWidth={2.5} />
-                              MOVA
+                              PENNIEWAIT
                             </span>
                           ) : (
                             <span
@@ -3260,12 +3260,12 @@ export default function CreateCircle() {
                             {memberSearchResult.identifier}
                           </p>
                         </div>
-                        {!memberSearchResult.isMovaUser && (
+                        {!memberSearchResult.isPennieWaitUser && (
                           <p
                             className="mt-1 text-[10px] leading-[1.5]"
                             style={{ color: themeColors.mid }}
                           >
-                            No MOVA account yet — they'll create one when they
+                            No PENNIEWAIT account yet — they'll create one when they
                             accept the invite.
                           </p>
                         )}
@@ -3440,7 +3440,7 @@ export default function CreateCircle() {
                                 >
                                   {m.displayName}
                                 </p>
-                                {m.isMovaUser ? (
+                                {m.isPennieWaitUser ? (
                                   <UserCheck
                                     size={11}
                                     style={{ color: themeColors.circle, flexShrink: 0 }}
@@ -3705,7 +3705,7 @@ export default function CreateCircle() {
                     />
                     <p className="text-[11px]" style={{ color: '#D97706' }}>
                       If fewer than {MIN_MEMBERS} members have joined when you
-                      press Start, the circle will not start — MOVA will wait
+                      press Start, the circle will not start — PENNIEWAIT will wait
                       for the minimum to be reached.
                     </p>
                   </div>
@@ -4036,7 +4036,7 @@ export default function CreateCircle() {
                                   >
                                     {m.displayName}
                                   </p>
-                                  {m.isMovaUser && (
+                                  {m.isPennieWaitUser && (
                                     <UserCheck
                                       size={11}
                                       style={{ color: themeColors.circle }}
@@ -4059,19 +4059,19 @@ export default function CreateCircle() {
                               <span
                                 className="shrink-0 rounded-full px-2 py-0.5 text-[9px] font-bold uppercase tracking-wide"
                                 style={{
-                                  backgroundColor: m.isMovaUser
+                                  backgroundColor: m.isPennieWaitUser
                                     ? isDark
                                       ? 'rgba(15, 185, 110, 0.15)'
                                       : 'rgba(15, 185, 110, 0.1)'
                                     : isDark
                                     ? 'rgba(245, 158, 11, 0.15)'
                                     : 'rgba(245, 158, 11, 0.1)',
-                                  color: m.isMovaUser
+                                  color: m.isPennieWaitUser
                                     ? themeColors.circle
                                     : '#F59E0B',
                                 }}
                               >
-                                {m.isMovaUser
+                                {m.isPennieWaitUser
                                   ? 'Invite pending'
                                   : 'Email invite'}
                               </span>

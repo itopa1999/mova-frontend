@@ -133,8 +133,8 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
     icon: Target,
     title: 'Target Amount',
     body:
-      'Choose how much to set aside in this wallet. This amount is locked from your main MOVA balance and stays in the wallet until it\'s released through an approved request.\n\n' +
-      'A one-time MOVA fee is added to the total cost shown below.',
+      'Choose how much to set aside in this wallet. This amount is locked from your main PENNIEWAIT balance and stays in the wallet until it\'s released through an approved request.\n\n' +
+      'A one-time PENNIEWAIT fee is added to the total cost shown below.',
   },
   step6: {
     icon: CheckCircle,
@@ -145,12 +145,12 @@ const STEP_TOURS: Record<TourKey, StepTour> = {
 }
 
 const STEP_TOUR_SEEN_KEYS: Record<TourKey, string> = {
-  step1: 'mova_tw_step1_seen',
-  step2: 'mova_tw_step2_seen',
-  step3: 'mova_tw_step3_seen',
-  step4: 'mova_tw_step4_seen',
-  step5: 'mova_tw_step5_seen',
-  step6: 'mova_tw_step6_seen',
+  step1: 'penniewait_tw_step1_seen',
+  step2: 'penniewait_tw_step2_seen',
+  step3: 'penniewait_tw_step3_seen',
+  step4: 'penniewait_tw_step4_seen',
+  step5: 'penniewait_tw_step5_seen',
+  step6: 'penniewait_tw_step6_seen',
 }
 
 /* ───────────── Component ───────────── */
@@ -236,7 +236,7 @@ export default function CreateTrusteeWallet() {
     destination: 'trustee',
   })
 
-  const walletFee = fees.totalMovaCharges
+  const walletFee = fees.totalPennieWaitCharges
   const totalCost = fees.totalUpfrontCharge
   const exceedsBalance = parsedTarget > 0 && totalCost > availableBalance
 
@@ -664,7 +664,7 @@ export default function CreateTrusteeWallet() {
 
             <div className="flex items-center justify-between">
               <span className="text-[12px]" style={{ color: themeColors.mid }}>
-                MOVA charges
+                PENNIEWAIT charges
               </span>
               <span
                 className="text-[13px] font-semibold"
@@ -1796,7 +1796,7 @@ export default function CreateTrusteeWallet() {
                   className="text-[11.5px] leading-[1.55]"
                   style={{ color: themeColors.mid }}
                 >
-                  When the trustee approves a release request, MOVA sends the
+                  When the trustee approves a release request, PENNIEWAIT sends the
                   money directly to this bank account. It must be an active
                   account you own.
                 </p>
@@ -1933,7 +1933,7 @@ export default function CreateTrusteeWallet() {
                           className="text-[11px]"
                           style={{ color: themeColors.mid }}
                         >
-                          MOVA Fee
+                          PENNIEWAIT Fee
                         </span>
                         <span
                           className="rounded-full px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide"
@@ -2273,7 +2273,7 @@ export default function CreateTrusteeWallet() {
                       ? trusteeDisplayName(selectedTrustee)
                       : 'your trustee'}
                   </strong>
-                  's approval. When they approve a request, MOVA sends the
+                  's approval. When they approve a request, PENNIEWAIT sends the
                   money to{' '}
                   <strong style={{ color: themeColors.charcoal }}>
                     {selectedBank ? selectedBank.bankName : 'your bank'}

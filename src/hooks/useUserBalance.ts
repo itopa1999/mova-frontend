@@ -57,7 +57,7 @@ const readBalanceFromSession = (): number => {
 }
 
 /**
- * Reads the user's main MOVA balance from sessionStorage and re-renders
+ * Reads the user's main PENNIEWAIT balance from sessionStorage and re-renders
  * whenever it changes. Also exposes `updateBalance` to write a new value
  * and notify all listeners.
  */
