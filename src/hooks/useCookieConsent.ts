@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react'
 
-const CONSENT_KEY = 'mova_cookie_consent_v1'
+const CONSENT_KEY = 'penniewait_cookie_consent_v1'
 
 interface ConsentRecord {
   status: 'accepted'

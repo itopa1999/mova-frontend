@@ -116,7 +116,7 @@ export default function SettingsPage() {
   const legalItems: SettingsItem[] = [
     {
       icon: <Info size={18} />,
-      label: 'About Mova',
+      label: 'About PennieWait',
       sub: 'What we do and why',
       onClick: () => navigate('/about'),
     },

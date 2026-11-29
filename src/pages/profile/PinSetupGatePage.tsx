@@ -47,7 +47,7 @@ type KeypadKey =
 type PinStep = 'current' | 'new' | 'confirm'
 type ScreenMode = 'intro' | 'keypad' | 'success' | 'forgot-otp' | 'forgot-new'
 
-const TOUR_SEEN_KEY = 'mova_pin_intro_seen'
+const TOUR_SEEN_KEY = 'penniewait_pin_intro_seen'
 
 export default function PinSetupGatePage() {
   const navigate = useNavigate()
@@ -455,7 +455,7 @@ export default function PinSetupGatePage() {
       return 'Verify your identity'
     }
     if (!hasPinSet) {
-      return step === 'confirm' ? 'Confirm your PIN' : 'Create your MOVA PIN'
+      return step === 'confirm' ? 'Confirm your PIN' : 'Create your PENNIEWAIT PIN'
     }
     if (step === 'current') return 'Enter current PIN'
     if (step === 'new') return 'Create new PIN'
@@ -621,7 +621,7 @@ export default function PinSetupGatePage() {
             className="mt-5 text-center text-[24px] font-extrabold tracking-[-0.03em]"
             style={{ color: themeColors.charcoal }}
           >
-            {hasPinSet ? 'Your MOVA PIN' : 'Secure your account'}
+            {hasPinSet ? 'Your PENNIEWAIT PIN' : 'Secure your account'}
           </h1>
 
           <p
@@ -753,7 +753,7 @@ export default function PinSetupGatePage() {
         <BottomSheet
           isOpen={infoSheet.activeSheet !== null}
           onClose={infoSheet.close}
-          title="Your MOVA PIN"
+          title="Your PENNIEWAIT PIN"
           icon={<LockKeyhole size={16} strokeWidth={2.4} />}
           footer={
             <button
@@ -849,7 +849,7 @@ export default function PinSetupGatePage() {
                     Never share it with anyone
                   </p>
                   <p className="mt-0.5 text-[12px] leading-[1.55]">
-                    Not even MOVA staff will ever ask for your PIN. Keep it
+                    Not even PENNIEWAIT staff will ever ask for your PIN. Keep it
                     private — always.
                   </p>
                 </div>

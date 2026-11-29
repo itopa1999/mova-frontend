@@ -50,28 +50,28 @@ export default function SplashScreen({ onFinish }: SplashScreenProps) {
 
   return (
     <div
-      className="mova-splash"
+      className="penniewait-splash"
       style={{
         backgroundColor: '#FFFFFF',
         opacity: isLeaving ? 0 : 1,
         transition: `opacity ${FADE_OUT_MS}ms ease-out`,
       }}
     >
-      <div className="mova-logo-container">
+      <div className="penniewait-logo-container">
         <div
-          className="mova-logo-mark"
+          className="penniewait-logo-mark"
           style={{ animationDuration: `${LOGO_FADE_IN_MS}ms` }}
         >
           <img
             src={LOGO_URL}
-            alt="MOVA"
+            alt="PENNIEWAIT"
             draggable={false}
           />
         </div>
 
         {showTagline && (
           <p
-            className="mova-logo-tagline"
+            className="penniewait-logo-tagline"
             style={{
               color: themeColors.mid,
               animationDuration: `${TAGLINE_FADE_IN_MS}ms`,

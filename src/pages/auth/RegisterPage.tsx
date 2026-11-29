@@ -354,7 +354,7 @@ export default function RegisterPage() {
         >
           Create your
           <br />
-          MOVA account
+          PENNIEWAIT account
         </h1>
 
         <p
@@ -365,7 +365,7 @@ export default function RegisterPage() {
           }}
         >
           Set money aside, choose when it becomes available, and
-          let MOVA follow the release rules you set.
+          let PENNIEWAIT follow the release rules you set.
         </p>
 
       </section>

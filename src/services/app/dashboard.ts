@@ -73,7 +73,7 @@ export interface DashboardData {
 export const getDashboard = async (): Promise<ApiResponse<DashboardData>> => {
   try {
     const response = await authApi.get<ApiResponse<DashboardData>>(
-      '/mova/home'
+      '/penniewait/home'
     )
 
     if (!response.data.is_success) {

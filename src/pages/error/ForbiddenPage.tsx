@@ -134,7 +134,7 @@ export default function ForbiddenPage() {
         <div className="mt-10 flex flex-col items-center gap-2">
           <img
             src={LOGO_URL}
-            alt="MOVA"
+            alt="PENNIEWAIT"
             className="h-12 w-12 rounded-xl object-contain"
             draggable={false}
           />
@@ -142,7 +142,7 @@ export default function ForbiddenPage() {
             className="font-mono text-[13px] font-bold tracking-[-0.08em]"
             style={{ color: themeColors.light }}
           >
-            MOVA
+            PENNIEWAIT
           </span>
         </div>
       </div>

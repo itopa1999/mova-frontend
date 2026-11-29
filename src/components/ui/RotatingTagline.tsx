@@ -7,10 +7,10 @@ const TAGLINES = [
   'Set money aside. Choose when it is released.',
   'Your money. Your rules. Your schedule.',
   'Keep money for later out of easy reach.',
-  'Set the release rules. MOVA follows them.',
+  'Set the release rules. PENNIEWAIT follows them.',
   'Less access all at once. More control.',
   'Choose when your money comes back to you.',
-  'MOVA releases your money on your schedule.',
+  'PENNIEWAIT releases your money on your schedule.',
   'Make your money available when you choose.',
   'A little more control over when you spend.',
 ]

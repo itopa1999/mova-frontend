@@ -1389,7 +1389,7 @@ export default function WithdrawalPage() {
       >
         <div style={{ color: themeColors.mid }}>
           <p className="text-[13px] leading-[1.65]">
-            Only money that has been released from your MOVA wallets can be
+            Only money that has been released from your PENNIEWAIT wallets can be
             withdrawn or used to pay bills. Money still following a release
             schedule stays locked until its turn.
           </p>
@@ -1411,7 +1411,7 @@ export default function WithdrawalPage() {
             <InfoRow
               icon={Lock}
               title="Locked"
-              desc="Still being controlled by a MOVA rule and cannot be moved yet."
+              desc="Still being controlled by a PENNIEWAIT rule and cannot be moved yet."
               themeColors={themeColors}
               isDark={isDark}
             />

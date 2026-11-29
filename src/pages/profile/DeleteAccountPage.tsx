@@ -206,7 +206,7 @@ export default function DeleteAccountPage() {
           key: 'main-balance',
           icon: Wallet,
           title: 'Main account balance needs attention',
-          description: `Your main MOVA balance is ${formatNaira(
+          description: `Your main PENNIEWAIT balance is ${formatNaira(
             userBalance
           )}. Balances above ₦${RESOLUTION_THRESHOLD} must be resolved first.`,
           tone: 'red' as const,
@@ -300,7 +300,7 @@ export default function DeleteAccountPage() {
             className="mb-3 text-2xl font-bold"
             style={headingStyle}
           >
-            Thank you for choosing MOVA
+            Thank you for choosing PENNIEWAIT
           </h1>
 
           <p
@@ -308,7 +308,7 @@ export default function DeleteAccountPage() {
             style={mutedStyle}
           >
             Your account deletion request has been received. We're sad to see
-            you go, but we're grateful you gave MOVA a try.
+            you go, but we're grateful you gave PENNIEWAIT a try.
           </p>
 
           <div
@@ -415,7 +415,7 @@ export default function DeleteAccountPage() {
             </h1>
 
             <p className="mt-0.5 text-xs" style={mutedStyle}>
-              Manage your MOVA account
+              Manage your PENNIEWAIT account
             </p>
           </div>
         </div>
@@ -441,12 +441,12 @@ export default function DeleteAccountPage() {
             className="mb-2 text-lg font-bold"
             style={{ color: themeColors.charcoal }}
           >
-            Are you sure you want to leave MOVA?
+            Are you sure you want to leave PENNIEWAIT?
           </h2>
 
           <p className="text-sm leading-relaxed" style={{ color: themeColors.mid }}>
             Deleting your account will begin the process of closing your
-            MOVA account. This action may affect your wallet configurations,
+            PENNIEWAIT account. This action may affect your wallet configurations,
             automation settings, and access to your account history.
           </p>
 
@@ -781,8 +781,8 @@ export default function DeleteAccountPage() {
                   }}
                 >
                   <option value="">Select a reason</option>
-                  <option value="not-needed">I no longer need MOVA</option>
-                  <option value="difficult">MOVA is difficult to use</option>
+                  <option value="not-needed">I no longer need PENNIEWAIT</option>
+                  <option value="difficult">PENNIEWAIT is difficult to use</option>
                   <option value="features">Missing features</option>
                   <option value="privacy">
                     Privacy or security concerns
@@ -792,7 +792,7 @@ export default function DeleteAccountPage() {
                 </select>
 
                 <p className="mt-2 text-xs" style={mutedStyle}>
-                  Your feedback helps us improve MOVA.
+                  Your feedback helps us improve PENNIEWAIT.
                 </p>
               </div>
 
@@ -814,7 +814,7 @@ export default function DeleteAccountPage() {
                   style={headingStyle}
                 >
                   I understand that closing my account may affect my access
-                  to MOVA, and that some financial or transaction records
+                  to PENNIEWAIT, and that some financial or transaction records
                   may be retained where legally required.
                 </span>
               </label>
@@ -932,7 +932,7 @@ export default function DeleteAccountPage() {
           </p>
 
           <p className="mt-1 text-sm leading-relaxed" style={mutedStyle}>
-            Contact MOVA support if you have questions about your account,
+            Contact PENNIEWAIT support if you have questions about your account,
             pending transactions, or personal data.
           </p>
 
@@ -992,7 +992,7 @@ export default function DeleteAccountPage() {
             </p>
             <p className="mt-1 text-[12px] leading-[1.5]" style={{ color: themeColors.mid }}>
               You're about to start the process of permanently closing your
-              MOVA account.
+              PENNIEWAIT account.
             </p>
           </div>
 

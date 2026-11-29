@@ -85,7 +85,7 @@ function ErrorFallback() {
           className="mt-10 text-center text-[11px]"
           style={{ color: themeColors.light }}
         >
-          If this keeps happening, please contact MOVA support.
+          If this keeps happening, please contact PENNIEWAIT support.
         </p>
       </div>
     </main>

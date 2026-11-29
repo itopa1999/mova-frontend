@@ -167,9 +167,9 @@ const buildTourSteps = (c: ThemeColors): TourStep[] => [
   {
     icon: Hand,
     iconColor: c.green,
-    title: 'Welcome to MOVA',
+    title: 'Welcome to PENNIEWAIT',
     body:
-      "When money is available all at once, it can be easy to spend more than you planned. MOVA helps you set money aside and choose when it is released. Here's a quick tour.",
+      "When money is available all at once, it can be easy to spend more than you planned. PENNIEWAIT helps you set money aside and choose when it is released. Here's a quick tour.",
   },
   {
     icon: Wallet,
@@ -267,9 +267,9 @@ const isTrusteeType = (type: string): boolean =>
 
 type TourKey = 'welcome'
 
-const TOUR_SEEN_KEY = 'mova_dashboard_tour_seen'
-const BALANCE_HIDDEN_KEY = 'mova_balance_hidden'
-const LOW_BALANCE_SHOWN_KEY = 'mova_low_balance_shown'
+const TOUR_SEEN_KEY = 'penniewait_dashboard_tour_seen'
+const BALANCE_HIDDEN_KEY = 'penniewait_balance_hidden'
+const LOW_BALANCE_SHOWN_KEY = 'penniewait_low_balance_shown'
 const LOW_BALANCE_THRESHOLD = 5000
 
 /* ───────────── Account status banner ───────────── */
@@ -900,7 +900,7 @@ export default function Dashboard() {
               className="mt-4 text-center text-[18px] font-bold"
               style={{ color: themeColors.charcoal }}
             >
-              Your Mova balance is low
+              Your PennieWait balance is low
             </h3>
 
             <p
@@ -908,7 +908,7 @@ export default function Dashboard() {
               style={{ color: themeColors.mid }}
             >
               You have less than {formatCurrency(LOW_BALANCE_THRESHOLD)} in your
-              main Mova balance. Top up so your wallets and automation can keep
+              main PennieWait balance. Top up so your wallets and automation can keep
               running without interruptions.
             </p>
 
@@ -1000,7 +1000,7 @@ export default function Dashboard() {
                   className="truncate text-[13px]"
                   style={{ color: 'rgba(255,255,255,0.7)' }}
                 >
-                  Mova Main Balance
+                  PennieWait Main Balance
                 </p>
                 <button
                   type="button"

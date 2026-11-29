@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-const CIRCLE_DETAILS_TOUR_SEEN_KEY = 'mova_circle_details_tour_seen'
+const CIRCLE_DETAILS_TOUR_SEEN_KEY = 'penniewait_circle_details_tour_seen'
 
 import { useNavigate, useParams } from 'react-router-dom'
 import {

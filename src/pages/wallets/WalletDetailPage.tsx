@@ -120,11 +120,11 @@ const TAB_TOURS: Record<TourKey, TabTour> = {
 }
 
 const TAB_TOUR_SEEN_KEYS: Record<TourKey, string> = {
-  overview: 'mova_wallet_tab_overview_seen',
-  activities: 'mova_wallet_tab_activities_seen',
-  schedule: 'mova_wallet_tab_schedule_seen',
-  bank: 'mova_wallet_tab_bank_seen',
-  utility: 'mova_wallet_tab_utility_seen',
+  overview: 'penniewait_wallet_tab_overview_seen',
+  activities: 'penniewait_wallet_tab_activities_seen',
+  schedule: 'penniewait_wallet_tab_schedule_seen',
+  bank: 'penniewait_wallet_tab_bank_seen',
+  utility: 'penniewait_wallet_tab_utility_seen',
 }
 
 const TERMINAL_STATUSES = ['completed', 'closed', 'broken']
@@ -171,7 +171,7 @@ const DESTINATION_META: Record<
     label: 'Keep in wallet balance',
     shortLabel: 'Wallet',
     description:
-      'Releases stay in this wallet — pay bills inside MOVA or withdraw to your bank.',
+      'Releases stay in this wallet — pay bills inside PENNIEWAIT or withdraw to your bank.',
     balanceNote:
       '\u201cAvailable to use\u201d is what you can spend or withdraw right now. Each release lands here and stays until you use it.',
     balanceNoteTone: 'positive',
@@ -185,13 +185,13 @@ const DESTINATION_META: Record<
     label: 'Send to main account',
     shortLabel: 'Main balance',
     description:
-      'Releases go back to your main MOVA account balance — not a separate wallet.',
+      'Releases go back to your main PENNIEWAIT account balance — not a separate wallet.',
     balanceNote:
       'The balance here tracks what will move to your main account. It doesn\u2019t sit here.',
     balanceNoteTone: 'neutral',
     heroLabel: 'Total released to main',
     heroNote:
-      'Total amount released to your main MOVA account so far. It moves straight to your main balance on each release.',
+      'Total amount released to your main PENNIEWAIT account so far. It moves straight to your main balance on each release.',
     icon: Lock,
     color: '#F59E0B',
   },
@@ -298,7 +298,7 @@ export default function WalletDetailPage() {
     destination: payoutDestination,
   })
 
-  const restartFee = restartFees.totalMovaCharges
+  const restartFee = restartFees.totalPennieWaitCharges
   const restartTotalCost = restartFees.totalUpfrontCharge
   const restartRemainingBalance = availableBalance - restartTotalCost
   const restartExceedsBalance =
@@ -1990,7 +1990,7 @@ export default function WalletDetailPage() {
                         : payoutDestination === 'wallet'
                         ? 'Total withdrawn from wallet balance'
                         : payoutDestination === 'main'
-                        ? 'Total withdrawn to Mova main balance'
+                        ? 'Total withdrawn to PennieWait main balance'
                         : 'Total spent on utilities'}
                     </p>
                   </div>
@@ -3437,7 +3437,7 @@ export default function WalletDetailPage() {
                     className="text-[11px]"
                     style={{ color: themeColors.mid }}
                   >
-                    MOVA fee
+                    PENNIEWAIT fee
                   </span>
                   <span
                     className="rounded-full px-1.5 py-0.5 text-[9px] font-semibold uppercase tracking-wide"

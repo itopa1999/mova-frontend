@@ -10,11 +10,11 @@ async function selfHealServiceWorker() {
   if (!import.meta.env.PROD) return
   if (!('serviceWorker' in navigator)) return
 
-  const storedVersion = sessionStorage.getItem('mova-app-version')
+  const storedVersion = sessionStorage.getItem('penniewait-app-version')
 
   if (storedVersion === APP_VERSION) return
 
-  sessionStorage.setItem('mova-app-version', APP_VERSION)
+  sessionStorage.setItem('penniewait-app-version', APP_VERSION)
 
   try {
     const regs = await navigator.serviceWorker.getRegistrations()

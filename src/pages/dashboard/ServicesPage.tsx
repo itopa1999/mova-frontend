@@ -43,7 +43,7 @@ const SERVICE_SECTIONS: ServiceSection[] = [
       {
         icon: Plus,
         label: 'Add Funds',
-        description: 'Top up your Mova main balance',
+        description: 'Top up your PennieWait main balance',
         path: '/dashboard/add-funds',
         color: '#34D399',
       },
@@ -155,7 +155,7 @@ export default function ServicesPage() {
               Services
             </h2>
             <p className="text-[13px]" style={{ color: themeColors.mid }}>
-              Everything you can do in Mova
+              Everything you can do in PennieWait
             </p>
           </div>
         </div>

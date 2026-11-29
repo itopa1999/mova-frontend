@@ -85,8 +85,8 @@ export default function WelcomePage() {
           >
             When all your money is available at once, it can be easy
             to spend more than you planned. Put money aside in a
-            MOVA wallet, set your release rules and schedule, and
-            MOVA makes it available when it is due.
+            PENNIEWAIT wallet, set your release rules and schedule, and
+            PENNIEWAIT makes it available when it is due.
           </p>
 
           {/* Links */}
@@ -111,7 +111,7 @@ export default function WelcomePage() {
               style={{ color: themeColors.green }}
             >
               <Info size={16} />
-              <span>About Mova</span>
+              <span>About PennieWait</span>
               <span className="transition-transform group-hover:translate-x-1">
                 →
               </span>
@@ -168,7 +168,7 @@ export default function WelcomePage() {
                   className="mt-0.5 text-[12px] leading-[1.5]"
                   style={{ color: themeColors.mid }}
                 >
-                  Choose the amount and timing. MOVA follows the
+                  Choose the amount and timing. PENNIEWAIT follows the
                   release schedule you set.
                 </p>
               </div>
@@ -199,7 +199,7 @@ export default function WelcomePage() {
                   className="mt-0.5 text-[12px] leading-[1.5]"
                   style={{ color: themeColors.mid }}
                 >
-                  When a release is due, MOVA sends the money to
+                  When a release is due, PENNIEWAIT sends the money to
                   the destination you selected.
                 </p>
               </div>
@@ -264,7 +264,7 @@ export default function WelcomePage() {
             </div>
           </div>
 
-          {/* Additional MOVA features */}
+          {/* Additional PENNIEWAIT features */}
           <div className="mt-8">
             <p
               className="mb-4 text-[12px] font-semibold uppercase tracking-wider"
@@ -345,7 +345,7 @@ export default function WelcomePage() {
               className="group mt-4 inline-flex cursor-pointer items-center gap-2 text-[13px] font-semibold transition-all hover:gap-3"
               style={{ color: themeColors.green }}
             >
-              <span>Explore what MOVA offers</span>
+              <span>Explore what PENNIEWAIT offers</span>
               <span className="transition-transform group-hover:translate-x-1">
                 →
               </span>

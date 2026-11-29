@@ -197,7 +197,7 @@ export default function Input({
             setFocused(false)
             onBlur?.()
           }}
-          className="mova-field-control min-w-0 flex-1 border-0 bg-transparent px-4 py-[16px] text-[15px] outline-none placeholder:text-[#9CA3AF] disabled:cursor-not-allowed disabled:opacity-60"
+          className="penniewait-field-control min-w-0 flex-1 border-0 bg-transparent px-4 py-[16px] text-[15px] outline-none placeholder:text-[#9CA3AF] disabled:cursor-not-allowed disabled:opacity-60"
           style={{
             color: themeColors.charcoal,
           }}

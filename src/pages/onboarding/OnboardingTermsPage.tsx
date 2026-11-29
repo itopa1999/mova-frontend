@@ -256,7 +256,7 @@ function TermsContent() {
               className="text-sm leading-relaxed"
               style={{ color: themeColors.mid }}
             >
-              These Terms explain the rules that apply when you use MOVA. They cover
+              These Terms explain the rules that apply when you use PENNIEWAIT. They cover
               your account, transactions, wallet features, and how we resolve disputes.
             </p>
           </div>

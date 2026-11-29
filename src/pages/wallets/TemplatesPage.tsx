@@ -94,7 +94,7 @@ const describeDestination = (destination: string): string => {
     case 'wallet':
       return 'Kept in wallet balance'
     case 'main':
-      return 'Added to main MOVA balance'
+      return 'Added to main PENNIEWAIT balance'
     default:
       return 'Wallet balance'
   }

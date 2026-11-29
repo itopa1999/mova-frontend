@@ -35,7 +35,7 @@ const BREAK_FEE_PERCENT = 0.02
 
 type PendingAction = 'break' | 'toggle' | null
 
-const BREAK_WARNING_SEEN_KEY = 'mova_break_warning_seen'
+const BREAK_WARNING_SEEN_KEY = 'penniewait_break_warning_seen'
 
 type SheetKey = 'breakWarning' | 'pauseConfirm'
 

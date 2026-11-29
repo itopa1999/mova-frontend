@@ -137,7 +137,7 @@ export default function AuthLayout({ children }: AuthLayoutProps) {
           >
             <img
               src={LOGO_URL}
-              alt="Mova"
+              alt="PennieWait"
               className="h-9 w-auto rounded-full object-contain"
               draggable={false}
             />
@@ -146,7 +146,7 @@ export default function AuthLayout({ children }: AuthLayoutProps) {
               className="font-mono text-[20px] font-bold tracking-[-0.07em]"
               style={{ color: themeColors.green }}
             >
-              MOVA
+              PENNIEWAIT
             </span>
           </button>
 
@@ -200,7 +200,7 @@ export default function AuthLayout({ children }: AuthLayoutProps) {
             className="text-center text-[11px]"
             style={{ color: themeColors.light }}
           >
-            MOVA v1 @ {currentYear}
+            PENNIEWAIT v1 @ {currentYear}
           </p>
         </div>
       </footer>

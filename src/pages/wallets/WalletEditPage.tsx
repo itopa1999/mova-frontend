@@ -106,7 +106,7 @@ const TOUR_STEPS: TourStep[] = [
   },
 ]
 
-const TOUR_SEEN_KEY = 'mova_wallet_edit_tour_seen'
+const TOUR_SEEN_KEY = 'penniewait_wallet_edit_tour_seen'
 
 // ─── Parse walletRules JSON safely ─────────────────────
 const parseWalletRules = (raw: string): ParsedWalletRules => {

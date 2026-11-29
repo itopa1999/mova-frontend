@@ -79,8 +79,8 @@ export default defineConfig({
         globIgnores: ['**/index.html'],
       },
       manifest: {
-        name: 'MOVA',
-        short_name: 'MOVA',
+        name: 'PENNIEWAIT',
+        short_name: 'PENNIEWAIT',
         description: 'Control when and how your money becomes available.',
         theme_color: '#0F172A',
         background_color: '#FFFFFF',

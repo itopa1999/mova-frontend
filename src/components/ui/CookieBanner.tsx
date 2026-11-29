@@ -42,7 +42,7 @@ export default function CookieBanner() {
           className="flex-1 pt-1 text-[12px] leading-[1.5]"
           style={{ color: themeColors.mid }}
         >
-          Mova uses cookies to keep you signed in and improve the app. By
+          PennieWait uses cookies to keep you signed in and improve the app. By
           continuing you accept our Cookie Policy.
         </p>
 

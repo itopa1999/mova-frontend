@@ -54,7 +54,7 @@ export default function TermsPage() {
               className="text-sm leading-relaxed"
               style={{ color: themeColors.mid }}
             >
-              Please read these terms carefully before using MOVA.
+              Please read these terms carefully before using PENNIEWAIT.
               You must be at least 18 years old to create an account
               or use our services.
             </p>
@@ -173,7 +173,7 @@ export default function TermsPage() {
                   size={16}
                   style={{ color: themeColors.green }}
                 />
-                About MOVA
+                About PENNIEWAIT
               </span>
 
               <span

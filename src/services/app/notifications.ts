@@ -17,7 +17,7 @@ export const getNotifications = async (
 ): Promise<ApiResponse<NotificationItem[]>> => {
   try {
     const response = await authApi.get<ApiResponse<NotificationItem[]>>(
-      `/mova/get-notifications?unreadOnly=${unreadOnly}`
+      `/penniewait/get-notifications?unreadOnly=${unreadOnly}`
     )
 
     if (!response.data.is_success) {
@@ -65,7 +65,7 @@ export const markNotificationAsRead = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.patch<ApiResponse<null>>(
-      `/mova/${id}/read-notification`
+      `/penniewait/${id}/read-notification`
     )
 
     if (!response.data.is_success) {
@@ -112,7 +112,7 @@ export const markAllNotificationsAsRead = async (): Promise<
 > => {
   try {
     const response = await authApi.patch<ApiResponse<null>>(
-      '/mova/read-all-notifications'
+      '/penniewait/read-all-notifications'
     )
 
     if (!response.data.is_success) {

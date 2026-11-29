@@ -7,7 +7,7 @@ export interface WalletFeeBreakdown {
   creationFee: number
   payoutFeePerRelease: number
   totalPayoutFee: number
-  totalMovaCharges: number
+  totalPennieWaitCharges: number
   totalUpfrontCharge: number
 }
 
@@ -42,7 +42,7 @@ const getStampDuty = (release: number): number => {
 
 // ─── Main calculator ──────────────────────────────────
 /**
- * Computes the full MOVA fee breakdown for a wallet.
+ * Computes the full PENNIEWAIT fee breakdown for a wallet.
  *
  * @param target       Total wallet target in naira
  * @param release      Amount released per schedule fire
@@ -68,7 +68,7 @@ export const calculateWalletFees = (
       creationFee: 0,
       payoutFeePerRelease: 0,
       totalPayoutFee: 0,
-      totalMovaCharges: 0,
+      totalPennieWaitCharges: 0,
       totalUpfrontCharge: 0,
     }
   }
@@ -88,15 +88,15 @@ export const calculateWalletFees = (
     totalPayoutFee = payoutFeePerRelease * releases
   }
 
-  const totalMovaCharges = creationFee + totalPayoutFee
-  const totalUpfrontCharge = target + totalMovaCharges
+  const totalPennieWaitCharges = creationFee + totalPayoutFee
+  const totalUpfrontCharge = target + totalPennieWaitCharges
 
   return {
     releases,
     creationFee,
     payoutFeePerRelease,
     totalPayoutFee,
-    totalMovaCharges,
+    totalPennieWaitCharges,
     totalUpfrontCharge,
   }
 }

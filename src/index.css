@@ -3,77 +3,77 @@
 @import 'tailwindcss';
 
 /* =========================================================
-   MOVA LIGHT THEME
+   PENNIEWAIT LIGHT THEME
    ========================================================= */
 
 :root {
-  --color-mova-green: #176B45;
-  --color-mova-green-light: #E8F4ED;
-  --color-mova-green-mid: #20885A;
+  --color-penniewait-green: #176B45;
+  --color-penniewait-green-light: #E8F4ED;
+  --color-penniewait-green-mid: #20885A;
 
    /* Trustee — blue */
-  --color-mova-trustee: #3B82F6;
-  --color-mova-trustee-light: #EFF6FF;
-  --color-mova-trustee-mid: #60A5FA;
+  --color-penniewait-trustee: #3B82F6;
+  --color-penniewait-trustee-light: #EFF6FF;
+  --color-penniewait-trustee-mid: #60A5FA;
 
   /* Circle (Ajo) — violet */
-  --color-mova-circle: #8B5CF6;
-  --color-mova-circle-light: #F5F3FF;
-  --color-mova-circle-mid: #A78BFA;
+  --color-penniewait-circle: #8B5CF6;
+  --color-penniewait-circle-light: #F5F3FF;
+  --color-penniewait-circle-mid: #A78BFA;
 
-  --color-mova-charcoal: #111827;
-  --color-mova-mid: #6B7280;
-  --color-mova-light: #9CA3AF;
+  --color-penniewait-charcoal: #111827;
+  --color-penniewait-mid: #6B7280;
+  --color-penniewait-light: #9CA3AF;
 
-  --color-mova-border: #E4EBE6;
-  --color-mova-background: #F3F7F4;
-  --color-mova-card: #FFFFFF;
+  --color-penniewait-border: #E4EBE6;
+  --color-penniewait-background: #F3F7F4;
+  --color-penniewait-card: #FFFFFF;
 
-  --color-mova-warning: #DC6803;
-  --color-mova-warning-background: #FEF3C7;
+  --color-penniewait-warning: #DC6803;
+  --color-penniewait-warning-background: #FEF3C7;
 
-  --color-mova-red: #DC2626;
-  --color-mova-red-background: #FEE2E2;
+  --color-penniewait-red: #DC2626;
+  --color-penniewait-red-background: #FEE2E2;
 
-  --color-mova-danger-background: #FFF0F0;
+  --color-penniewait-danger-background: #FFF0F0;
 }
 
 /* =========================================================
-   MOVA DARK THEME
+   PENNIEWAIT DARK THEME
    ========================================================= */
 
 html.dark {
   color-scheme: dark;
 
-  --color-mova-green: #55D994;
-  --color-mova-green-light: #153B2B;
-  --color-mova-green-mid: #38B977;
+  --color-penniewait-green: #55D994;
+  --color-penniewait-green-light: #153B2B;
+  --color-penniewait-green-mid: #38B977;
 
   /* Trustee — brighter in dark */
-  --color-mova-trustee: #60A5FA;
-  --color-mova-trustee-light: #1E3A5F;
-  --color-mova-trustee-mid: #93C5FD;
+  --color-penniewait-trustee: #60A5FA;
+  --color-penniewait-trustee-light: #1E3A5F;
+  --color-penniewait-trustee-mid: #93C5FD;
 
   /* Circle — brighter in dark */
-  --color-mova-circle: #A78BFA;
-  --color-mova-circle-light: #2A1F4D;
-  --color-mova-circle-mid: #C4B5FD;
+  --color-penniewait-circle: #A78BFA;
+  --color-penniewait-circle-light: #2A1F4D;
+  --color-penniewait-circle-mid: #C4B5FD;
 
-  --color-mova-charcoal: #F9FAFB;
-  --color-mova-mid: #9CA3AF;
-  --color-mova-light: #6B7280;
+  --color-penniewait-charcoal: #F9FAFB;
+  --color-penniewait-mid: #9CA3AF;
+  --color-penniewait-light: #6B7280;
 
-  --color-mova-border: #263A30;
-  --color-mova-background: #0B1510;
-  --color-mova-card: #111E17;
+  --color-penniewait-border: #263A30;
+  --color-penniewait-background: #0B1510;
+  --color-penniewait-card: #111E17;
 
-  --color-mova-warning: #F59E0B;
-  --color-mova-warning-background: #3A2D0B;
+  --color-penniewait-warning: #F59E0B;
+  --color-penniewait-warning-background: #3A2D0B;
 
-  --color-mova-red: #F87171;
-  --color-mova-red-background: #3A1818;
+  --color-penniewait-red: #F87171;
+  --color-penniewait-red-background: #3A1818;
 
-  --color-mova-danger-background: #3A1818;
+  --color-penniewait-danger-background: #3A1818;
 }
 
 /* =========================================================
@@ -97,10 +97,10 @@ textarea:not(.bg-transparent):not(.border-0),
 select:not(.bg-transparent):not(.border-0) {
   min-height: 48px;
   padding: 12px 16px;
-  border: 1px solid var(--color-mova-border);
+  border: 1px solid var(--color-penniewait-border);
   border-radius: 12px;
-  background-color: var(--color-mova-background);
-  color: var(--color-mova-charcoal);
+  background-color: var(--color-penniewait-background);
+  color: var(--color-penniewait-charcoal);
   font-family: inherit;
   font-size: 14px;
   line-height: 1.5;
@@ -123,7 +123,7 @@ select:not(.bg-transparent):not(.border-0):disabled {
 input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="hidden"]):not(.bg-transparent):not(.border-0):not([maxlength="1"])[aria-invalid="true"],
 textarea:not(.bg-transparent):not(.border-0)[aria-invalid="true"],
 select:not(.bg-transparent):not(.border-0)[aria-invalid="true"] {
-  border-color: var(--color-mova-red);
+  border-color: var(--color-penniewait-red);
 }
 
 /* Shared focus and invalid states for editable form controls. */
@@ -144,7 +144,7 @@ select:not(.bg-transparent):not(.border-0)[aria-invalid="true"] {
   select
 ):focus-visible {
   outline: none;
-  border-color: var(--color-mova-green);
+  border-color: var(--color-penniewait-green);
   box-shadow: none;
 }
 
@@ -179,8 +179,8 @@ html {
 body {
   font-family: 'DM Sans', system-ui, sans-serif;
 
-  background-color: var(--color-mova-background);
-  color: var(--color-mova-charcoal);
+  background-color: var(--color-penniewait-background);
+  color: var(--color-penniewait-charcoal);
 
   transition:
     background-color 300ms ease,
@@ -202,8 +202,8 @@ body {
 }
 
 ::selection {
-  color: var(--color-mova-charcoal);
-  background: var(--color-mova-green-light);
+  color: var(--color-penniewait-charcoal);
+  background: var(--color-penniewait-green-light);
 }
 
 button,
@@ -325,10 +325,10 @@ label {
 
 
 /* =========================================================
-   MOVA SPLASH
+   PENNIEWAIT SPLASH
    ========================================================= */
 
-.mova-splash {
+.penniewait-splash {
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -348,7 +348,7 @@ label {
    LOGO
    ========================================================= */
 
-.mova-logo-container {
+.penniewait-logo-container {
   display: flex;
   flex-direction: column;
 
@@ -360,7 +360,7 @@ label {
   padding: 24px;
 }
 
-.mova-logo-mark {
+.penniewait-logo-mark {
   width: clamp(96px, 18vw, 140px);
   height: clamp(96px, 18vw, 140px);
 
@@ -368,12 +368,12 @@ label {
   align-items: center;
   justify-content: center;
 
-  animation: movaFadeIn 900ms
+  animation: penniewaitFadeIn 900ms
     cubic-bezier(0.22, 1, 0.36, 1)
     both;
 }
 
-.mova-logo-mark img {
+.penniewait-logo-mark img {
   display: block;
 
   width: 100%;
@@ -385,7 +385,7 @@ label {
   -webkit-user-drag: none;
 }
 
-.mova-logo-tagline {
+.penniewait-logo-tagline {
   max-width: 340px;
 
   margin: 24px auto 0;
@@ -400,7 +400,7 @@ label {
 
   letter-spacing: -0.01em;
 
-  animation: movaFadeIn 900ms
+  animation: penniewaitFadeIn 900ms
     cubic-bezier(0.22, 1, 0.36, 1)
     both;
 }
@@ -409,7 +409,7 @@ label {
    FADE IN
    ========================================================= */
 
-@keyframes movaFadeIn {
+@keyframes penniewaitFadeIn {
   0% {
     opacity: 0;
     transform: translateY(6px);
@@ -433,12 +433,12 @@ label {
   }
 }
 @media (max-width: 640px) {
-  .mova-logo-mark {
+  .penniewait-logo-mark {
     width: 100px;
     height: 100px;
   }
 
-  .mova-logo-tagline {
+  .penniewait-logo-tagline {
     max-width: 280px;
     margin-top: 20px;
   }
@@ -449,8 +449,8 @@ label {
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
-  .mova-logo-mark,
-  .mova-logo-tagline {
+  .penniewait-logo-mark,
+  .penniewait-logo-tagline {
     animation: none !important;
     opacity: 1;
     transform: none;
