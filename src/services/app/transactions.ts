@@ -64,7 +64,7 @@ export const getTransactions = async (
     if (filter.search) params.search = filter.search
 
     const response = await authApi.get<ApiResponse<PaginatedTransactions>>(
-      '/bank-account/transactions',
+      '/v1/bank-account/transactions',
       { params }
     )
 

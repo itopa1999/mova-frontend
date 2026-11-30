@@ -102,7 +102,7 @@ export const getWalletCategories = async (
 ): Promise<ApiResponse<WalletCategory[]>> => {
   try {
     const response = await authApi.get<ApiResponse<WalletCategory[]>>(
-      '/wallets/categories',
+      '/v1/wallets/categories',
       {
         params: walletType ? { walletType } : undefined,
       }
@@ -166,7 +166,7 @@ export const getBankAccounts = async (): Promise<
 > => {
   try {
     const response = await authApi.get<ApiResponse<BankAccount[]>>(
-      '/bank-account'
+      '/v1/bank-account'
     )
 
     if (!response.data.is_success) {
@@ -228,7 +228,7 @@ export const createWallet = async (
 ): Promise<ApiResponse<CreateWalletResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<CreateWalletResponse>>(
-      '/wallets/create',
+      '/v1/wallets/create',
       payload
     )
 

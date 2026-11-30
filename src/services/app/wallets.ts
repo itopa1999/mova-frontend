@@ -43,7 +43,7 @@ export const getWallets = async (
     const apiPage = page + 1;
     
     const response = await authApi.get<ApiResponse<WalletsData>>(
-      '/wallets',
+      '/v1/wallets',
       {
         params: {
           page: apiPage, // API expects 1-based page

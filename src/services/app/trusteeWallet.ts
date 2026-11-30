@@ -88,7 +88,7 @@ export const getWalletReleaseRequests = async (
     if (status) params.append('status', status)
 
     const response = await authApi.get<ApiResponse<ReleaseRequestsPage>>(
-      `/trustee/wallets/${walletId}/release-requests?${params.toString()}`
+      `/v1/trustee/wallets/${walletId}/release-requests?${params.toString()}`
     )
 
     if (!response.data.is_success) {
@@ -148,7 +148,7 @@ export const getTrusteeWalletDetail = async (
 ): Promise<ApiResponse<TrusteeWalletDetail>> => {
   try {
     const response = await authApi.get<ApiResponse<TrusteeWalletDetail>>(
-      `/trustee/wallets/${walletId}`
+      `/v1/trustee/wallets/${walletId}`
     )
 
     if (!response.data.is_success) {
@@ -238,7 +238,7 @@ export const requestRelease = async (
 ): Promise<ApiResponse<RequestReleaseResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<RequestReleaseResponse>>(
-      `/trustee/wallets/${walletId}/release-requests`,
+      `/v1/trustee/wallets/${walletId}/release-requests`,
       payload
     )
 
@@ -295,7 +295,7 @@ export const getReleaseRequestConsent = async (
 ): Promise<ApiResponse<ReleaseRequestConsentInfo>> => {
   try {
     const response = await authApi.get<ApiResponse<ReleaseRequestConsentInfo>>(
-      `/trustee/wallets/release/validate/${token}`
+      `/v1/trustee/wallets/release/validate/${token}`
     )
     return response.data
   } catch (error) {
@@ -318,7 +318,7 @@ export const approveReleaseRequest = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      `/trustee/wallets/release/${token}/approve`
+      `/v1/trustee/wallets/release/${token}/approve`
     )
     return response.data
   } catch (error) {
@@ -342,7 +342,7 @@ export const rejectReleaseRequest = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      `/trustee/wallets/release/${token}/reject`,
+      `/v1/trustee/wallets/release/${token}/reject`,
       { reason }
     )
     return response.data

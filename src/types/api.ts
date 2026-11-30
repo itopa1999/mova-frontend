@@ -100,7 +100,7 @@ const redirectToLogin = () => {
 const refreshAccessToken = async (): Promise<boolean> => {
   try {
     const response = await axios.post<ApiResponse<RefreshTokenResponse>>(
-      `${authApiBaseUrl}/auth/refresh-token`,
+      `${authApiBaseUrl}/v1/auth/refresh-token`,
       { platform: 'web' },
       {
         withCredentials: true,

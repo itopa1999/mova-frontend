@@ -17,7 +17,7 @@ export interface DepositTransaction {
 export const getDepositHistory = async (): Promise<ApiResponse<DepositTransaction[]>> => {
   try {
     const response = await authApi.get<ApiResponse<DepositTransaction[]>>(
-      '/bank-account/deposits'
+      '/v1/bank-account/deposits'
     );
 
     if (!response.data.is_success) {
@@ -74,7 +74,7 @@ export const getAvailableWithdrawalBalance = async (): Promise<
 > => {
   try {
     const response = await authApi.get<ApiResponse<AvailableWithdrawalBalance>>(
-      '/bank-account/withdrawal/available-balance'
+      '/v1/bank-account/withdrawal/available-balance'
     );
 
     if (!response.data.is_success) {
@@ -138,7 +138,7 @@ export const fundAccount = async (
 ): Promise<ApiResponse<FundAccountResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<FundAccountResponse>>(
-      '/bank-account/fund-account',
+      '/v1/bank-account/fund-account',
       payload
     );
 
@@ -185,7 +185,7 @@ export const retryDeposit = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      `/bank-account/retry/${transactionId}/deposit`
+      `/v1/bank-account/retry/${transactionId}/deposit`
     );
 
     if (!response.data.is_success) {
@@ -242,7 +242,7 @@ export interface FundingMethod {
 export const getFundingMethod = async (): Promise<ApiResponse<FundingMethod>> => {
   try {
     const response = await authApi.get<ApiResponse<FundingMethod>>(
-      '/bank-account/funding-method'
+      '/v1/bank-account/funding-method'
     );
 
     if (!response.data.is_success) {

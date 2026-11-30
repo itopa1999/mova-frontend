@@ -55,7 +55,7 @@ export const createWithdrawal = async (
 ): Promise<ApiResponse<WithdrawalResult>> => {
   try {
     const response = await authApi.post<ApiResponse<WithdrawalResult>>(
-      '/bank-account/withdrawal',
+      '/v1/bank-account/withdrawal',
       payload
     )
     return response.data

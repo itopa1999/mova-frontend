@@ -16,7 +16,7 @@ export interface ResendVerificationData {
 export const resendVerificationCode = async (data: ResendVerificationRequest): Promise<ApiResponse<ResendVerificationData>> => {
   try {
     const response = await authApi.post<ApiResponse<ResendVerificationData>>(
-      '/auth/resend-verification-token',
+      '/v1/auth/resend-verification-token',
       data
     );
 

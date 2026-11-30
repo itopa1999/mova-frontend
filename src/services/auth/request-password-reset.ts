@@ -17,7 +17,7 @@ export const requestPasswordReset = async (
   try {
     console.log(data)
     const response = await authApi.post<ApiResponse<RequestPasswordResetData>>(
-      '/auth/forgot-password',
+      '/v1/auth/forgot-password',
       data
     );
 

@@ -25,7 +25,7 @@ export const getReleases = async (
 ): Promise<ApiResponse<ReleasesData>> => {
   try {
     const response = await authApi.get<ApiResponse<ReleasesData>>(
-      `/wallets/releases?upcomingLimit=${upcomingLimit}`
+      `/v1/wallets/releases?upcomingLimit=${upcomingLimit}`
     )
     return response.data
   } catch (error) {

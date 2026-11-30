@@ -31,7 +31,7 @@ export const getAccountDeletionEligibility = async (): Promise<
 > => {
   try {
     const response = await authApi.get<ApiResponse<AccountDeletionEligibility>>(
-      '/auth/account-deletion'
+      '/v1/auth/account-deletion'
     )
 
     if (!response.data.is_success) {
@@ -81,7 +81,7 @@ export const requestAccountDeletion = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.delete<ApiResponse<null>>(
-      '/auth/account-deletion',
+      '/v1/auth/account-deletion',
       {
         data: { reason: reason ?? null },
       }

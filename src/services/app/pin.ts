@@ -16,7 +16,7 @@ export const verifyPin = async (data: VerifyPinRequest): Promise<ApiResponse<Ver
 
   try {
     const response = await authApi.post<ApiResponse<VerifyPinData>>(
-      '/security/pin/verify',
+      '/v1/security/pin/verify',
       {
         pin: encryptedPin,
         platform: data.platform || 'web',
@@ -68,7 +68,7 @@ export interface HasPinSetResponse {
 }
 
 export async function hasPinSetUp(): Promise<ApiResponse<HasPinSetResponse>> {
-  const response = await authApi.get<ApiResponse<HasPinSetResponse>>('/security/pin/has-pin-setup')
+  const response = await authApi.get<ApiResponse<HasPinSetResponse>>('/v1/security/pin/has-pin-setup')
   return response.data
 }
 
@@ -87,7 +87,7 @@ export const setupPinGate = async (data: PinSetupRequest): Promise<ApiResponse<P
 
   try {
     const response = await authApi.post<ApiResponse<PinSetupData>>(
-      '/security/pin/set',
+      '/v1/security/pin/set',
       { ...data, pin: encryptedPin }
     );
 
@@ -157,7 +157,7 @@ export async function changePin(
 
   try {
     const response = await authApi.put<ApiResponse<ChangePinResponse>>(
-    '/security/pin/change',
+    '/v1/security/pin/change',
     {
       ...payload,
       currentPin: encryptedCurrentPin,
@@ -217,7 +217,7 @@ export const sendForgotPinOtp = async (payload: {
 }): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      '/security/pin/forgot-pin-send',
+      '/v1/security/pin/forgot-pin-send',
       payload
     )
 
@@ -255,7 +255,7 @@ export const verifyForgotPinOtp = async (payload: {
 }): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      '/security/pin/forgot-pin-verify',
+      '/v1/security/pin/forgot-pin-verify',
       payload
     )
 

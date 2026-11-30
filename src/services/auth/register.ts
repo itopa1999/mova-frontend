@@ -40,7 +40,7 @@ export const registerUser = async (
 ): Promise<ApiResponse<RegisterData>> => {
   try {
     const response = await authApi.post<ApiResponse<RegisterData>>(
-      '/auth/register',
+      '/v1/auth/register',
       data,
     )
 

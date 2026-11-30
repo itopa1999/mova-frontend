@@ -83,7 +83,7 @@ export const createRenewalPolicy = async (
 ): Promise<ApiResponse<CreateRenewalPolicyResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<CreateRenewalPolicyResponse>>(
-      `/wallets/${walletId}/automation`,
+      `/v1/wallets/${walletId}/automation`,
       payload
     )
 
@@ -134,7 +134,7 @@ export const getRenewalPolicy = async (
 ): Promise<ApiResponse<RenewalPolicy>> => {
   try {
     const response = await authApi.get<ApiResponse<RenewalPolicy>>(
-      `/wallets/${walletId}/automation`
+      `/v1/wallets/${walletId}/automation`
     )
     return response.data
   } catch (error) {
@@ -161,7 +161,7 @@ export const getRenewalEvents = async (
 ): Promise<ApiResponse<RenewalEventsResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<RenewalEventsResponse>>(
-      `/wallets/${walletId}/automation/events`,
+      `/v1/wallets/${walletId}/automation/events`,
       {
         params: { page, pageSize },
       }
@@ -196,7 +196,7 @@ export const toggleRenewal = async (
 ): Promise<ApiResponse<ToggleRenewalResponse>> => {
   try {
     const response = await authApi.put<ApiResponse<ToggleRenewalResponse>>(
-      `/wallets/${walletId}/automation/toggle`
+      `/v1/wallets/${walletId}/automation/toggle`
     )
 
     if (!response.data.is_success) {
@@ -239,7 +239,7 @@ export const updateRenewalPolicy = async (
 ): Promise<ApiResponse<CreateRenewalPolicyResponse>> => {
   try {
     const response = await authApi.put<ApiResponse<CreateRenewalPolicyResponse>>(
-      `/wallets/${walletId}/automation`,
+      `/v1/wallets/${walletId}/automation`,
       payload
     )
 

@@ -17,7 +17,7 @@ export const verifyResetToken = async (
 ): Promise<ApiResponse<VerifyResetTokenData>> => {
   try {
     const response = await authApi.post<ApiResponse<VerifyResetTokenData>>(
-      '/auth/verify-forgot-password',
+      '/v1/auth/verify-forgot-password',
       data
     );
 
