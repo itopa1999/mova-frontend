@@ -10,6 +10,7 @@ export interface VerifyResetTokenRequest {
 export interface VerifyResetTokenData {
   userPublicId: string;
   isVerified: boolean;
+  resetToken: string;
 }
 
 export const verifyResetToken = async (

@@ -44,6 +44,7 @@ import {
   createTrusteeWallet,
   type VerifiedTrustee,
 } from '../../services/app/createWalletTrustee'
+import { getFeatureFlags, type FeatureFlags } from '../../services/app/dashboard'
 
 /* ───────────── Constants ───────────── */
 
@@ -204,6 +205,9 @@ export default function CreateTrusteeWallet() {
   const [isVerifyingPin, setIsVerifyingPin] = useState(false)
   const [submitError, setSubmitError] = useState<string | null>(null)
 
+  const [flags, setFlags] = useState<FeatureFlags | null>(null)
+  const [isLoadingFlags, setIsLoadingFlags] = useState(true)
+
   const [showSuccess, setShowSuccess] = useState(false)
   const [createdWalletId, setCreatedWalletId] = useState<number | null>(null)
   const [createdCharges, setCreatedCharges] = useState<number>(0)
@@ -244,6 +248,26 @@ export default function CreateTrusteeWallet() {
     trustee.name && trustee.name.trim().length > 0
       ? trustee.name
       : trustee.email.split('@')[0]
+
+  /* ─── Feature flags ─── */
+
+  useEffect(() => {
+    let cancelled = false
+    const load = async () => {
+      const res = await getFeatureFlags()
+      if (cancelled) return
+      setFlags(
+        res.is_success && res.data
+          ? res.data
+          : { wallet: false, trustee: false, circle: false }
+      )
+      setIsLoadingFlags(false)
+    }
+    load()
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   /* ─── Template prefill ─── */
 
@@ -595,6 +619,74 @@ export default function CreateTrusteeWallet() {
       <Info size={14} strokeWidth={2.4} />
     </button>
   )
+
+  /* ─── Feature flag guard ─── */
+
+  if (isLoadingFlags) {
+    return (
+      <AppLayout>
+        <div className="flex min-h-[400px] items-center justify-center py-5">
+          <div
+            className="h-8 w-8 animate-spin rounded-full border-4"
+            style={{
+              borderColor: themeColors.trustee,
+              borderTopColor: 'transparent',
+            }}
+          />
+        </div>
+      </AppLayout>
+    )
+  }
+
+  if (!flags?.trustee) {
+    return (
+      <AppLayout>
+        <div className="flex min-h-[75vh] flex-col items-center justify-center px-4 text-center">
+          <div
+            className="flex h-20 w-20 items-center justify-center rounded-full"
+            style={{
+              backgroundColor: isDark
+                ? 'rgba(245, 158, 11, 0.15)'
+                : 'rgba(245, 158, 11, 0.08)',
+            }}
+          >
+            <Lock
+              size={36}
+              strokeWidth={2.2}
+              style={{ color: '#F59E0B' }}
+            />
+          </div>
+
+          <h2
+            className="mt-5 text-center text-[22px] font-bold leading-tight"
+            style={{ color: themeColors.charcoal }}
+          >
+            Trustee wallets are unavailable
+          </h2>
+
+          <p
+            className="mt-3 max-w-[320px] text-center text-[14px] leading-[1.6]"
+            style={{ color: themeColors.mid }}
+          >
+            Trustee wallets aren't available right now. We're rolling this out
+            gradually — please check back shortly.
+          </p>
+
+          <button
+            type="button"
+            onClick={() => navigate(-1)}
+            className="mt-6 flex items-center justify-center gap-2 rounded-[14px] px-6 py-3 text-[14px] font-semibold transition-all hover:opacity-90 active:scale-[0.98]"
+            style={{
+              backgroundColor: themeColors.trustee,
+              color: '#FFFFFF',
+            }}
+          >
+            Go back
+          </button>
+        </div>
+      </AppLayout>
+    )
+  }
 
   /* ─── Success screen ─── */
 

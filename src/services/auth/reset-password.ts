@@ -5,6 +5,7 @@ import { AxiosError } from 'axios';
 export interface ResetPasswordRequest {
   userPublicId: string;
   newPassword: string;
+  resetToken: string;
 }
 
 export type ResetPasswordData = null;
