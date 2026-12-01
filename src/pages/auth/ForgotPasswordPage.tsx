@@ -107,6 +107,7 @@ export default function ForgotPasswordPage() {
   const [step, setStep] = useState<Step>(1)
   const [userPublicId, setUserPublicId] = useState('')
   const [email, setEmail] = useState('')
+  const [resetToken, setResetToken] = useState('')
 
   // =======================================================
   // STEP 1: EMAIL OR PHONE
@@ -239,6 +240,9 @@ export default function ForgotPasswordPage() {
       })
 
       if (response.is_success) {
+        if (response.data && response.data.resetToken) {
+          setResetToken(response.data.resetToken)
+        }
         setStep(3)
       }
     } finally {
@@ -292,6 +296,7 @@ export default function ForgotPasswordPage() {
       const response = await resetPassword({
         userPublicId: userPublicId,
         newPassword: newPassword.trim(),
+        resetToken: resetToken,
       })
 
       if (response.is_success) {

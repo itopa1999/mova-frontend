@@ -61,6 +61,7 @@ import { verifyPin } from '../../services/app/pin'
 import { PinChallengeType } from '../../types/enums/pinChallengeType'
 import { useWalletFees } from '../../hooks/useWalletFees'
 import { UseUserBalance } from '../../hooks/useUserBalance'
+import { getFeatureFlags, type FeatureFlags } from '../../services/app/dashboard'
 
 /* ───────────── Types ───────────── */
 
@@ -406,6 +407,9 @@ export default function CreateCircle() {
 
   const [copiedField, setCopiedField] = useState<'code' | 'link' | null>(null)
 
+  const [flags, setFlags] = useState<FeatureFlags | null>(null)
+  const [isLoadingFlags, setIsLoadingFlags] = useState(true)
+
   const update = <K extends keyof CircleForm>(
     key: K,
     value: CircleForm[K]
@@ -507,11 +511,29 @@ export default function CreateCircle() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
-
   useEffect(() => {
     setCurrentStep(1)
     setMaxStepReached(1)
   }, [templateState])
+
+
+  useEffect(() => {
+    let cancelled = false
+    const load = async () => {
+      const res = await getFeatureFlags()
+      if (cancelled) return
+      setFlags(
+        res.is_success && res.data
+          ? res.data
+          : { wallet: false, trustee: false, circle: false }
+      )
+      setIsLoadingFlags(false)
+    }
+    load()
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   const contribution = parseNaira(form.contributionAmount)
   const deposit = parseNaira(form.depositAmount)
@@ -1234,6 +1256,74 @@ export default function CreateCircle() {
           </p>
         )}
       </div>
+    )
+  }
+
+    /* ─── Feature flag guard ─── */
+
+  if (isLoadingFlags) {
+    return (
+      <AppLayout>
+        <div className="flex min-h-[400px] items-center justify-center py-5">
+          <div
+            className="h-8 w-8 animate-spin rounded-full border-4"
+            style={{
+              borderColor: themeColors.circle,
+              borderTopColor: 'transparent',
+            }}
+          />
+        </div>
+      </AppLayout>
+    )
+  }
+
+  if (!flags?.circle) {
+    return (
+      <AppLayout>
+        <div className="flex min-h-[75vh] flex-col items-center justify-center px-4 text-center">
+          <div
+            className="flex h-20 w-20 items-center justify-center rounded-full"
+            style={{
+              backgroundColor: isDark
+                ? 'rgba(245, 158, 11, 0.15)'
+                : 'rgba(245, 158, 11, 0.08)',
+            }}
+          >
+            <Lock
+              size={36}
+              strokeWidth={2.2}
+              style={{ color: '#F59E0B' }}
+            />
+          </div>
+
+          <h2
+            className="mt-5 text-center text-[22px] font-bold leading-tight"
+            style={{ color: themeColors.charcoal }}
+          >
+            Circles are unavailable
+          </h2>
+
+          <p
+            className="mt-3 max-w-[320px] text-center text-[14px] leading-[1.6]"
+            style={{ color: themeColors.mid }}
+          >
+            Savings circles aren't available right now. We're rolling this out
+            gradually — please check back shortly.
+          </p>
+
+          <button
+            type="button"
+            onClick={() => navigate(-1)}
+            className="mt-6 flex items-center justify-center gap-2 rounded-[14px] px-6 py-3 text-[14px] font-semibold transition-all hover:opacity-90 active:scale-[0.98]"
+            style={{
+              backgroundColor: themeColors.circle,
+              color: '#FFFFFF',
+            }}
+          >
+            Go back
+          </button>
+        </div>
+      </AppLayout>
     )
   }
 
