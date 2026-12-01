@@ -210,7 +210,7 @@ export const getCircleDetails = async (
 ): Promise<ApiResponse<CircleDetailsResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<CircleDetailsResponse>>(
-      `/circle/details/${walletId}`
+      `/v1/circle/details/${walletId}`
     )
 
     if (!response.data.is_success) {
@@ -268,8 +268,8 @@ export const getCircleMembers = async (
 ): Promise<ApiResponse<CircleMembersResponse>> => {
   try {
     const url = status && status !== 'all'
-      ? `/circle/details/${walletId}/members?status=${encodeURIComponent(status)}`
-      : `/circle/details/${walletId}/members`
+      ? `/v1/circle/details/${walletId}/members?status=${encodeURIComponent(status)}`
+      : `/v1/circle/details/${walletId}/members`
 
     const response = await authApi.get<ApiResponse<CircleMembersResponse>>(url)
 
@@ -328,8 +328,8 @@ export const getCircleContributions = async (
 ): Promise<ApiResponse<CircleContributionsResponse>> => {
   try {
     const url = targetMemberUserPublicId
-      ? `/circle/details/${walletId}/contributions?targetMemberUserPublicId=${encodeURIComponent(targetMemberUserPublicId)}`
-      : `/circle/details/${walletId}/contributions`
+      ? `/v1/circle/details/${walletId}/contributions?targetMemberUserPublicId=${encodeURIComponent(targetMemberUserPublicId)}`
+      : `/v1/circle/details/${walletId}/contributions`
 
     const response = await authApi.get<ApiResponse<CircleContributionsResponse>>(url)
 
@@ -387,7 +387,7 @@ export const getCircleRounds = async (
 ): Promise<ApiResponse<CircleRoundsResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<CircleRoundsResponse>>(
-      `/circle/details/${walletId}/rounds`
+      `/v1/circle/details/${walletId}/rounds`
     )
 
     if (!response.data.is_success) {
@@ -454,7 +454,7 @@ export const updateCircleRotation = async (
 ): Promise<ApiResponse<UpdateCircleRotationResponse>> => {
   try {
     const response = await authApi.patch<ApiResponse<UpdateCircleRotationResponse>>(
-      `/circle/details/${walletId}/rotation`,
+      `/v1/circle/details/${walletId}/rotation`,
       payload
     )
     if (!response.data.is_success) {
@@ -503,7 +503,7 @@ export const removeCircleMember = async (
 ): Promise<ApiResponse<RemoveCircleMemberResponse>> => {
   try {
     const response = await authApi.delete<ApiResponse<RemoveCircleMemberResponse>>(
-      `/circle/details/${walletId}/members/${userPublicId}`
+      `/v1/circle/details/${walletId}/members/${userPublicId}`
     )
     if (!response.data.is_success) {
       window.dispatchEvent(
@@ -560,7 +560,7 @@ export const updateCircleDetails = async (
 ): Promise<ApiResponse<{ updated: boolean }>> => {
   try {
     const response = await authApi.put<ApiResponse<{ updated: boolean }>>(
-      `/circle/details/${walletId}`,
+      `/v1/circle/details/${walletId}`,
       payload
     )
     if (!response.data.is_success) {
@@ -601,7 +601,7 @@ export const updateCircleStatus = async (
   // eslint-disable-next-line no-useless-catch
   try {
     const response = await authApi.patch<ApiResponse<{ updated: boolean }>>(
-      `/circle/details/${walletId}/status`,
+      `/v1/circle/details/${walletId}/status`,
       { status }
     )
     if (!response.data.is_success) {

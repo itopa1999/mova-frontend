@@ -14,7 +14,7 @@ export const resetPassword = async (
 ): Promise<ApiResponse<ResetPasswordData>> => {
   try {
     const response = await authApi.post<ApiResponse<ResetPasswordData>>(
-      '/auth/reset-password',
+      '/v1/auth/reset-password',
       data
     );
 

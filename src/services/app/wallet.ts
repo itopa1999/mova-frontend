@@ -171,7 +171,7 @@ export interface ScheduleResponse {
 export const getWalletDetails = async (walletId: number): Promise<ApiResponse<WalletDetailData>> => {
   try {
     const response = await authApi.get<ApiResponse<WalletDetailData>>(
-      `/wallets/${walletId}/details`
+      `/v1/wallets/${walletId}/details`
     );
 
     if (!response.data.is_success) {
@@ -218,7 +218,7 @@ export const getWalletActivities = async (
 ): Promise<ApiResponse<PagedActivitiesResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<PagedActivitiesResponse>>(
-      `/wallets/${walletId}/activities`,
+      `/v1/wallets/${walletId}/activities`,
       { params: { page } }
     );
 
@@ -263,7 +263,7 @@ export const getWalletActivities = async (
 export const getWalletSchedule = async (walletId: number): Promise<ApiResponse<ScheduleResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<ScheduleResponse>>(
-      `/wallets/${walletId}/schedule-preview`
+      `/v1/wallets/${walletId}/schedule-preview`
     );
 
     if (!response.data.is_success) {
@@ -316,7 +316,7 @@ export interface BankAccountData {
 export const getWalletBankAccount = async (walletId: number): Promise<ApiResponse<BankAccountData>> => {
   try {
     const response = await authApi.get<ApiResponse<BankAccountData>>(
-      `/wallets/${walletId}/bank-account`
+      `/v1/wallets/${walletId}/bank-account`
     )
 
     if (!response.data.is_success) {
@@ -369,7 +369,7 @@ export interface AvailableBank {
 export const getAvailableBanks = async (): Promise<ApiResponse<AvailableBank[]>> => {
   try {
     const response = await authApi.get<ApiResponse<AvailableBank[]>>(
-      '/bank-account'
+      '/v1/bank-account'
     )
 
     if (!response.data.is_success) {
@@ -416,7 +416,7 @@ export const linkBankToWallet = async (walletId: number, bankAccountId: number):
   try {
     console.log('linkBankToWallet called with:', { walletId, bankAccountId })
     const response = await authApi.post<ApiResponse<BankAccountData>>(
-      `/bank-account/${walletId}/bank-account`,
+      `/v1/bank-account/${walletId}/bank-account`,
       {
         bankAccountId: bankAccountId,
       }
@@ -466,7 +466,7 @@ export const breakWallet = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.put<ApiResponse<null>>(
-      `/wallets/${walletId}/break`
+      `/v1/wallets/${walletId}/break`
     )
 
     if (!response.data.is_success) {
@@ -512,7 +512,7 @@ export const pauseWallet = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.put<ApiResponse<null>>(
-      `/wallets/${walletId}/toggle-status`
+      `/v1/wallets/${walletId}/toggle-status`
     )
 
     if (!response.data.is_success) {
@@ -574,7 +574,7 @@ export const getWalletPayouts = async (
   page = 1
 ): Promise<ApiResponse<PagedPayoutsResponse>> => {
   const response = await authApi.get<ApiResponse<PagedPayoutsResponse>>(
-    `/wallets/${walletId}/payouts`,
+    `/v1/wallets/${walletId}/payouts`,
     { params: { page } }
   )
   return response.data
@@ -587,7 +587,7 @@ export const restartWallet = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.put<ApiResponse<null>>(
-      `/wallets/${walletId}/restart`
+      `/v1/wallets/${walletId}/restart`
     )
 
     if (!response.data.is_success) {

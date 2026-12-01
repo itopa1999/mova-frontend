@@ -23,7 +23,7 @@ export const setupPin = async (
 
   try {
     const response = await authApi.post<ApiResponse<PinSetupData>>(
-      '/security/pin/set',
+      '/v1/security/pin/set',
       { ...data, pin: encryptedPin },
     )
 

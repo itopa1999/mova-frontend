@@ -45,7 +45,7 @@ export const getWalletTemplates = async (
 ): Promise<ApiResponse<WalletTemplatesResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<WalletTemplatesResponse>>(
-      '/wallets/templates',
+      '/v1/wallets/templates',
       {
         params: {
           page,

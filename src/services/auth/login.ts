@@ -61,7 +61,7 @@ export const loginUser = async (
     }
 
     const response = await authApi.post<ApiResponse<LoginResultPayload>>(
-      '/auth/login',
+      '/v1/auth/login',
       payload,
     )
 

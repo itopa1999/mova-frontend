@@ -44,7 +44,7 @@ export const getSchedulePreview = async (
 ): Promise<ApiResponse<PreviewData>> => {
   try {
     const response = await authApi.post<ApiResponse<PreviewData>>(
-      '/wallets/preview',
+      '/v1/wallets/preview',
       payload
     );
 

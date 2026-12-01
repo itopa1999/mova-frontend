@@ -53,7 +53,7 @@ export interface SavedBank {
 export const searchBanks = async (query: string): Promise<ApiResponse<BankSearchResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<BankSearchResponse>>(
-      '/bank-account/banks',
+      '/v1/bank-account/banks',
       {
         params: {
           name: query,
@@ -102,7 +102,7 @@ export const searchBanks = async (query: string): Promise<ApiResponse<BankSearch
 export const verifyBankAccount = async (data: VerifyAccountRequest): Promise<ApiResponse<VerifyAccountResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<VerifyAccountResponse>>(
-      '/bank-account/banks/verify',
+      '/v1/bank-account/banks/verify',
       data
     );
 
@@ -147,7 +147,7 @@ export const verifyBankAccount = async (data: VerifyAccountRequest): Promise<Api
 export const saveBankAccount = async (data: SaveBankRequest): Promise<ApiResponse<SaveBankResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<SaveBankResponse>>(
-      '/bank-account',
+      '/v1/bank-account',
       data
     );
 
@@ -192,7 +192,7 @@ export const saveBankAccount = async (data: SaveBankRequest): Promise<ApiRespons
 export const getBankAccounts = async (): Promise<ApiResponse<SavedBank[]>> => {
   try {
     const response = await authApi.get<ApiResponse<SavedBank[]>>(
-      '/bank-account'
+      '/v1/bank-account'
     );
 
     if (!response.data.is_success) {
@@ -236,7 +236,7 @@ export const getBankAccounts = async (): Promise<ApiResponse<SavedBank[]>> => {
 export const deleteBankAccount = async (id: number): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.delete<ApiResponse<null>>(
-      `/bank-account/${id}/remove`
+      `/v1/bank-account/${id}/remove`
     );
 
     if (!response.data.is_success) {

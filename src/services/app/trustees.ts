@@ -15,7 +15,7 @@ export const getTrusteeInviteConsent = async (
 ): Promise<ApiResponse<TrusteeInviteConsentInfo>> => {
   try {
     const response = await authApi.get<ApiResponse<TrusteeInviteConsentInfo>>(
-      `/trustee/wallets/validate/invitation/${token}`
+      `/v1/trustee/wallets/validate/invitation/${token}`
     )
     return response.data
   } catch (error) {
@@ -38,7 +38,7 @@ export const acceptTrusteeInvite = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      `/trustee/wallets/accept/invitation/${token}`
+      `/v1/trustee/wallets/accept/invitation/${token}`
     )
     return response.data
   } catch (error) {
@@ -62,7 +62,7 @@ export const declineTrusteeInvite = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      `/trustee/wallets/decline/invitation/${token}`,
+      `/v1/trustee/wallets/decline/invitation/${token}`,
       { reason }
     )
     return response.data
@@ -105,7 +105,7 @@ export const listOwnerTrustees = async (): Promise<
 > => {
   try {
     const response = await authApi.get<ApiResponse<ListOwnerTrusteesData>>(
-      '/trustee/wallets/trustee'
+      '/v1/trustee/wallets/trustee'
     )
 
     if (!response.data.is_success) {
@@ -176,7 +176,7 @@ export const inviteTrustee = async (
 ): Promise<ApiResponse<InviteTrusteeData>> => {
   try {
     const response = await authApi.post<ApiResponse<InviteTrusteeData>>(
-      '/trustee/wallets/invite',
+      '/v1/trustee/wallets/invite',
       payload
     )
 
@@ -213,7 +213,7 @@ export const resendTrusteeInvitation = async (
 ): Promise<ApiResponse<ResendInvitationData>> => {
   try {
     const response = await authApi.post<ApiResponse<ResendInvitationData>>(
-      `/trustee/wallets/resend-invitation/${trusteeId}`
+      `/v1/trustee/wallets/resend-invitation/${trusteeId}`
     )
 
     if (!response.data.is_success) {
@@ -242,7 +242,7 @@ export const deleteTrustee = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.delete<ApiResponse<null>>(
-      `/trustee/wallets/trustee/${trusteeId}`
+      `/v1/trustee/wallets/trustee/${trusteeId}`
     )
     return response.data
   } catch (error) {

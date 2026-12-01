@@ -23,7 +23,7 @@ export const searchCircleInvitee = async (
 ): Promise<ApiResponse<SearchCircleInviteeResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<SearchCircleInviteeResponse>>(
-      '/circle/invitees/search',
+      '/v1/circle/invitees/search',
       payload
     )
 
@@ -128,7 +128,7 @@ export const addCircleMembers = async (
 ): Promise<ApiResponse<AddCircleMembersResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<AddCircleMembersResponse>>(
-      `/circle/${circleId}/invites`,
+      `/v1/circle/${circleId}/invites`,
       payload.map(({ identifier, userPublicId, phone, displayName }) => ({ identifier, targetUserPublicId: userPublicId, phone, displayName }))
     )
 
@@ -186,7 +186,7 @@ export const createCircle = async (
 ): Promise<ApiResponse<CreateCircleResponse>> => {
   try {
     const response = await authApi.post<ApiResponse<CreateCircleResponse>>(
-      '/circle/create',
+      '/v1/circle/create',
       payload
     )
 
@@ -305,7 +305,7 @@ export const getCircleInviteDetails = async (
 ): Promise<ApiResponse<CircleInviteDetailsResponse>> => {
   try {
     const response = await authApi.get<ApiResponse<CircleInviteDetailsResponse>>(
-      `/circle/invite/${encodeURIComponent(inviteCode.trim())}`
+      `/v1/circle/invite/${encodeURIComponent(inviteCode.trim())}`
     )
 
     if (!response.data.is_success) {
@@ -377,7 +377,7 @@ export const acceptCircleInvitation = async (
     const response = await authApi.post<
       ApiResponse<AcceptCircleInvitationResponse>
     >(
-      `/circle/invite/${encodeURIComponent(inviteCode.trim())}/accept`,
+      `/v1/circle/invite/${encodeURIComponent(inviteCode.trim())}/accept`,
       payload
     )
 

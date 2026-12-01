@@ -28,7 +28,7 @@ export const verifyEmail = async (
 ): Promise<ApiResponse<VerifyEmailData>> => {
   try {
     const response = await authApi.post<ApiResponse<VerifyEmailData>>(
-      '/auth/verify-account',
+      '/v1/auth/verify-account',
       data,
     )
 

@@ -63,7 +63,7 @@ export const getCurrentLegalDocument = async (
   try {
     const response = await authApi.get<
       ApiResponse<CurrentLegalDocumentsResponse>
-    >('/legal/current', {
+    >('/v1/legal/current', {
       params: { type },
     })
 
@@ -96,7 +96,7 @@ export const acceptLegalDocument = async (
 ): Promise<ApiResponse<AcceptConsentData>> => {
   try {
     const response = await authApi.post<ApiResponse<AcceptConsentData>>(
-      `/legal/accept/${type.toLowerCase()}`,
+      `/v1/legal/accept/${type.toLowerCase()}`,
       { documentVersion },
     )
 

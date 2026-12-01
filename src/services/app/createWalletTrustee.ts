@@ -23,7 +23,7 @@ export const getVerifiedTrustees = async (): Promise<
 > => {
   try {
     const response = await authApi.get<ApiResponse<ListVerifiedTrusteesData>>(
-      '/trustee/wallets/list/verified/trustees'
+      '/v1/trustee/wallets/list/verified/trustees'
     )
 
     if (!response.data.is_success) {
@@ -103,7 +103,7 @@ export const createTrusteeWallet = async (
   try {
     const response = await authApi.post<
       ApiResponse<CreateTrusteeWalletResponse>
-    >('/trustee/wallets/create', payload)
+    >('/v1/trustee/wallets/create', payload)
 
     if (!response.data.is_success) {
       window.dispatchEvent(

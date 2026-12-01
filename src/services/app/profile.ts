@@ -53,7 +53,7 @@ export interface ProfileData {
 export const getProfile = async (): Promise<ApiResponse<ProfileData>> => {
   try {
     const response = await authApi.get<ApiResponse<ProfileData>>(
-      '/auth/profile'
+      '/v1/auth/profile'
     )
 
     if (!response.data.is_success) {
@@ -103,7 +103,7 @@ export const submitProfileChangeRequest = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      '/auth/request-profile-change',
+      '/v1/auth/request-profile-change',
       { requestReason }
     )
 
@@ -156,7 +156,7 @@ export const changePassword = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.post<ApiResponse<null>>(
-      '/auth/change-password',
+      '/v1/auth/change-password',
       payload
     )
 
@@ -207,7 +207,7 @@ export const updateNotificationPreference = async (
 ): Promise<ApiResponse<null>> => {
   try {
     const response = await authApi.put<ApiResponse<null>>(
-      '/auth/notification-preferences',
+      '/v1/auth/notification-preferences',
       { key, enabled }
     )
 

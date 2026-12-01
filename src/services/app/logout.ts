@@ -14,7 +14,7 @@ export const logoutUser = async (): Promise<ApiResponse<LogoutData>> => {
 
   try {
     const response = await authApi.post<ApiResponse<LogoutData>>(
-      '/auth/logout',
+      '/v1/auth/logout',
       {
         headers: {
           'Content-Type': 'application/json',

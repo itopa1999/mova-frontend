@@ -20,7 +20,7 @@ export const checkRegistrationAvailability = async (
 ): Promise<ApiResponse<CheckAvailabilityData>> => {
   try {
     const response = await authApi.post<ApiResponse<CheckAvailabilityData>>(
-      '/auth/check-availability',
+      '/v1/auth/check-availability',
       payload
     )
 

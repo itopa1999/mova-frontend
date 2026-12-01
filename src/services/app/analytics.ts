@@ -29,7 +29,7 @@ export const getAnalytics = async (
     const dateString = `${year}-${String(month).padStart(2, '0')}-01`
     
     const response = await authApi.get<ApiResponse<AnalyticsData>>(
-      '/wallets/analytics',
+      '/v1/wallets/analytics',
       {
         params: {
           date: dateString,
